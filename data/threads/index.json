@@ -38,6 +38,46 @@
   ],
   "threads": [
     {
+      "count": 5,
+      "created": "2026-11-09",
+      "first": "2026-11-04",
+      "id": "ex-ilva",
+      "last": "2026-11-29",
+      "status": "aperto",
+      "theme": "economia",
+      "title": "Ex Ilva"
+    },
+    {
+      "count": 11,
+      "created": "2026-11-09",
+      "first": "2026-11-03",
+      "id": "crisi-iran-usa",
+      "last": "2026-11-29",
+      "status": "aperto",
+      "theme": "esteri",
+      "title": "Crisi tra Iran e Stati Uniti"
+    },
+    {
+      "count": 2,
+      "created": "2026-11-17",
+      "first": "2026-11-17",
+      "id": "legge-elettorale",
+      "last": "2026-11-29",
+      "status": "aperto",
+      "theme": "politica",
+      "title": "La nuova legge elettorale"
+    },
+    {
+      "count": 8,
+      "created": "2026-11-22",
+      "first": "2026-11-13",
+      "id": "inchiesta-via-damelio",
+      "last": "2026-11-29",
+      "status": "aperto",
+      "theme": "sicurezza",
+      "title": "Via D'Amelio e l'agenda rossa di Borsellino"
+    },
+    {
       "count": 33,
       "created": "2026-11-09",
       "first": "2026-11-03",
@@ -56,16 +96,6 @@
       "status": "aperto",
       "theme": "esteri",
       "title": "Ucraina, i negoziati di pace"
-    },
-    {
-      "count": 10,
-      "created": "2026-11-09",
-      "first": "2026-11-03",
-      "id": "crisi-iran-usa",
-      "last": "2026-11-27",
-      "status": "aperto",
-      "theme": "esteri",
-      "title": "Crisi tra Iran e Stati Uniti"
     },
     {
       "count": 8,
@@ -96,16 +126,6 @@
       "status": "aperto",
       "theme": "tech",
       "title": "La quotazione in Borsa di Anthropic"
-    },
-    {
-      "count": 7,
-      "created": "2026-11-22",
-      "first": "2026-11-13",
-      "id": "inchiesta-via-damelio",
-      "last": "2026-11-26",
-      "status": "aperto",
-      "theme": "sicurezza",
-      "title": "Via D'Amelio e l'agenda rossa di Borsellino"
     },
     {
       "count": 8,
@@ -158,16 +178,6 @@
       "title": "La nomina all'Anac"
     },
     {
-      "count": 1,
-      "created": "2026-11-17",
-      "first": "2026-11-17",
-      "id": "legge-elettorale",
-      "last": "2026-11-17",
-      "status": "aperto",
-      "theme": "politica",
-      "title": "La nuova legge elettorale"
-    },
-    {
       "count": 7,
       "created": "2026-11-09",
       "first": "2026-11-06",
@@ -176,16 +186,6 @@
       "status": "aperto",
       "theme": "sicurezza",
       "title": "Falsi allarmi bomba"
-    },
-    {
-      "count": 4,
-      "created": "2026-11-09",
-      "first": "2026-11-04",
-      "id": "ex-ilva",
-      "last": "2026-11-10",
-      "status": "aperto",
-      "theme": "economia",
-      "title": "Ex Ilva"
     },
     {
       "count": 2,
@@ -228,16 +228,6 @@
       "title": "Milano, lo sciopero Atm del 13 novembre"
     },
     {
-      "count": 2,
-      "created": "2026-11-09",
-      "first": "2026-11-04",
-      "id": "morti-sul-lavoro",
-      "last": "2026-11-05",
-      "status": "aperto",
-      "theme": "economia",
-      "title": "Morti sul lavoro"
-    },
-    {
       "count": 6,
       "created": "2026-11-15",
       "first": "2026-11-15",
@@ -246,6 +236,16 @@
       "status": "chiuso",
       "theme": "ambiente",
       "title": "Cop31, la conferenza sul clima di Antalya"
+    },
+    {
+      "count": 2,
+      "created": "2026-11-09",
+      "first": "2026-11-04",
+      "id": "morti-sul-lavoro",
+      "last": "2026-11-05",
+      "status": "chiuso",
+      "theme": "economia",
+      "title": "Morti sul lavoro"
     }
   ]
 }
