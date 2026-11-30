@@ -49,7 +49,7 @@
         "crisi-iran-usa",
         "bolla-ai"
       ],
-      "status": "aperto",
+      "status": "chiuso",
       "summary": "Il 3 novembre i democratici hanno conquistato Camera e Senato nelle elezioni di metà mandato. Trump ha prima detto di accettare il risultato, poi ha ordinato indagini sui democratici e cambiato capo dello staff. La sconfitta pesa anche sui mercati e sulla politica estera.",
       "theme": "esteri",
       "title": "Usa, le elezioni di metà mandato"
@@ -140,7 +140,7 @@
       "created": "2026-11-09",
       "id": "sciopero-atm",
       "related": [],
-      "status": "aperto",
+      "status": "chiuso",
       "summary": "I lavoratori Atm hanno proclamato uno sciopero di 24 ore per venerdì 13 novembre: chiedono aumenti, turni più sostenibili, più sicurezza e nessuna privatizzazione.",
       "theme": "economia",
       "title": "Milano, lo sciopero Atm del 13 novembre"

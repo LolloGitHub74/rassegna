@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-30",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "La premier saluta la vittoria di Popolari e Vox e definisce l'affluenza record un bel segnale. Tajani: vittoria dei popolari europei. Salvini festeggia il risultato di Vox.",
+          "title": "Spagna, Meloni si congratula con «gli amici» Feijóo e Abascal",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/meloni-congratulazioni-agli-amici-feijo-e-abascal-affluenza-bel-segnale_3e5975c8-f14a-4288-8053-9d673e3c4e9f.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "Il Sole 24 Ore",
+          "summary": "Meloni presenta la misura: per gli altri nuovi contratti a canone concordato firmati nel 2027 la cedolare secca scende dal 10% al 5%. L'obiettivo è riportare case sul mercato.",
+          "thread": {
+            "added": "2026-11-30",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, affitti: tassa all'1% per chi affitta a canone concordato agli under 36",
+          "url": "https://ilsole24ore.com/art/ddl-bilancio-meloni-favorisce-affitti-prezzi-sostenibili-specie-i-giovani-AJcNbjVC"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Tra gli emendamenti prioritari della maggioranza ci sono crediti d'imposta al 50 o al 75% e l'estensione del fondo per i neonati ai bambini nati dal 2027.",
+          "thread": {
+            "added": "2026-11-30",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, la maggioranza spinge nuovi incentivi e il fondo per i neonati",
+          "url": "https://ansa.it/sito/notizie/politica/2026/11/29/manovra-maggioranza-spinge-nuovi-incentivi_d324ed45-1ca4-4dfb-aff6-99034cec8766.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Dal 1° dicembre le famiglie possono passare a un altro fornitore di energia elettrica in tempi più brevi, con le nuove regole dell'Autorità per l'energia (Arera).",
+          "title": "Bollette, da dicembre si cambia fornitore della luce con la procedura rapida",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/11/28/da-dicembre-e-possibile-cambiare-il-fornitore-elettrico-con-procedura-rapida_a62941c5-8f60-4842-a7c1-cbaf6db85c56.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il Pp di Feijóo è primo con il 32,5% e insieme a Vox supera i 176 seggi necessari. Il Psoe di Sánchez tiene, ma perde il governo. Affluenza oltre il 78%, record dal 1982.",
+          "title": "Spagna, vince la destra: Popolari primi, Vox vola e c'è la maggioranza",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/la-spagna-in-massa-al-voto.-esulta-il-pp-vinceremo-le-elezioni-e-feijoo-sara-premier_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Eisenkot rifiuta la rotazione offerta dal premier uscente. Il presidente Herzog invita Netanyahu e la procura a un'intesa per chiudere il processo.",
+          "title": "Israele, Eisenkot respinge la rotazione proposta da Netanyahu",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/processo-netanyahu-herzog-invita-le-parti-ad-unintesa-per-concludere-il-dibattimento_c58334e0-9c88-4987-b686-06a4a6ad0e3c.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-11-30T07:15:00+01:00"
+}

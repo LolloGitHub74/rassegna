@@ -38,6 +38,16 @@
   ],
   "threads": [
     {
+      "count": 35,
+      "created": "2026-11-09",
+      "first": "2026-11-03",
+      "id": "manovra-2027",
+      "last": "2026-11-30",
+      "status": "aperto",
+      "theme": "economia",
+      "title": "Manovra 2027"
+    },
+    {
       "count": 5,
       "created": "2026-11-09",
       "first": "2026-11-04",
@@ -76,16 +86,6 @@
       "status": "aperto",
       "theme": "sicurezza",
       "title": "Via D'Amelio e l'agenda rossa di Borsellino"
-    },
-    {
-      "count": 33,
-      "created": "2026-11-09",
-      "first": "2026-11-03",
-      "id": "manovra-2027",
-      "last": "2026-11-28",
-      "status": "aperto",
-      "theme": "economia",
-      "title": "Manovra 2027"
     },
     {
       "count": 19,
@@ -208,12 +208,22 @@
       "title": "Milano, il futuro di San Siro"
     },
     {
+      "count": 6,
+      "created": "2026-11-15",
+      "first": "2026-11-15",
+      "id": "cop31-antalya",
+      "last": "2026-11-23",
+      "status": "chiuso",
+      "theme": "ambiente",
+      "title": "Cop31, la conferenza sul clima di Antalya"
+    },
+    {
       "count": 5,
       "created": "2026-11-09",
       "first": "2026-11-03",
       "id": "midterm-usa-2026",
       "last": "2026-11-09",
-      "status": "aperto",
+      "status": "chiuso",
       "theme": "esteri",
       "title": "Usa, le elezioni di metà mandato"
     },
@@ -223,19 +233,9 @@
       "first": "2026-11-03",
       "id": "sciopero-atm",
       "last": "2026-11-09",
-      "status": "aperto",
+      "status": "chiuso",
       "theme": "economia",
       "title": "Milano, lo sciopero Atm del 13 novembre"
-    },
-    {
-      "count": 6,
-      "created": "2026-11-15",
-      "first": "2026-11-15",
-      "id": "cop31-antalya",
-      "last": "2026-11-23",
-      "status": "chiuso",
-      "theme": "ambiente",
-      "title": "Cop31, la conferenza sul clima di Antalya"
     },
     {
       "count": 2,
