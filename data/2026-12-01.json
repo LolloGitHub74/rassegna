@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-01",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "Quotidiano Nazionale",
+          "summary": "La Commissione promuove la decima e ultima richiesta di pagamento: con questa l'Italia riceverà tutti i 194,4 miliardi del Piano. Meloni: «Sfida vinta».",
+          "title": "Pnrr, via libera Ue all'ultima rata da 28,4 miliardi",
+          "url": "https://www.quotidiano.net/politica/pnrr-via-libera-ue-allultima-rata-da-28-4-miliardi-3c6b7947"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Pesano ancora i prezzi dell'energia, mentre l'inflazione di fondo scende all'1,8%. La fiducia delle famiglie sale, quella delle imprese cala in tutti i settori.",
+          "thread": {
+            "added": "2026-12-01",
+            "id": "caro-vita-bollette"
+          },
+          "title": "Istat, a novembre inflazione ferma al 5,5%. Sale la fiducia dei consumatori",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/11/30/istat-a-novembre-sale-fiducia-consumatori-cala-per-imprese_019bda31-b785-4afc-8edf-d8ce0cf4a066.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Al ministero delle Imprese è stato firmato l'accordo quadro con il gruppo italo-francese dei semiconduttori per nuovi investimenti negli stabilimenti italiani.",
+          "title": "Stm, firmato l'accordo quadro: 9,7 miliardi di investimenti in Italia",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/11/30/firmato-al-mimit-accordo-quadro-su-stm-97-miliardi-di-investimenti-in-italia_b830783f-ecdf-4bb0-9a29-933129d67d1d.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Nell'ultima audizione al Parlamento europeo Lagarde dice che l'Eurozona crescerà più del previsto. La prossima riunione della Bce è il 17 dicembre.",
+          "title": "Bce, Lagarde: crescita sopra le stime, possibile un nuovo rialzo dei tassi",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/11/30/lagarde-saluta-il-pe-pil-sopra-le-stime-e-incognita-rialzo-tassi_bb334552-64a5-4905-a594-1070bbfb950d.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Dopo sette mesi di analisi degli atti, la procura generale di Milano indica cinque elementi che scagionerebbero Alberto Stasi, condannato per l'omicidio di Chiara Poggi.",
+          "title": "Garlasco, la procura generale chiede la revisione della condanna di Stasi",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/garlasco-la-procura-generale-chiede-la-revisione-cinque-elementi-scagionano-stasi_3925b9da-766a-4745-8836-0540f8715cd3.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "A Roma l'ultimo saluto all'ex capo della Polizia. Mercoledì la Direzione nazionale antimafia riunisce le procure che indagano sul caso.",
+          "thread": {
+            "added": "2026-12-01",
+            "id": "inchiesta-via-damelio"
+          },
+          "title": "Funerali di De Gennaro, presente Mattarella. Vertice delle procure all'Antimafia",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/laddio-a-de-gennaro-la-liberta-si-ottiene-con-la-verita_baf21557-8251-49df-9585-84a4a426a838.html"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "Sky TG24",
+          "summary": "A Palazzo Chigi i due leader parlano di Ucraina, difesa e bilancio Ue. Sul bilancio le posizioni restano distanti; Germania e Italia lontane anche sui migranti.",
+          "title": "Meloni incontra Merz e teme un allargamento della guerra in Ucraina",
+          "url": "https://tg24.sky.it/politica/2026/11/30/merz-roma-oggi-papa-leone-xiv-meloni"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Dopo la sconfitta alle elezioni vinte da Popolari e Vox, Sánchez lascia la guida del Psoe e rinuncia al seggio: «Sarò un semplice militante».",
+          "title": "Spagna, Sánchez si dimette da leader socialista e da deputato",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/sanchez-mi-dimetto-da-leader-e-da-deputato-saro-un-semplice-militante_88836b5a-0ace-4da9-8429-49c5aae9fc69.html"
+        },
+        {
+          "source": "Italpress",
+          "summary": "Teheran nega l'attacco in cui sono morti due italiani e parla di operazione «sotto falsa bandiera». Chiede perché fossero in una base usata contro l'Iran.",
+          "thread": {
+            "added": "2026-12-01",
+            "id": "crisi-iran-usa"
+          },
+          "title": "Kuwait, l'Iran chiede all'Italia di spiegare la presenza dei tecnici nella base",
+          "url": "https://www.italpress.com/iran-ministero-degli-esteri-italia-spieghi-la-presenza-di-propri-cittadini-nella-base-militare-in-kuwait/"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "PBS",
+          "summary": "Il ceo Dario Amodei spiega che il rinvio a gennaio serve a rafforzare le misure di sicurezza, non a rispondere a un incidente specifico.",
+          "title": "Anthropic rinvia di sei settimane l'addestramento del prossimo modello",
+          "url": "https://www.pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Von der Leyen riceve dal suo inviato per l'AI industriale un piano in dieci punti: più potenza di calcolo, semiconduttori e applicazioni per sanità e agricoltura.",
+          "title": "L'Ue punta al 15% della capacità mondiale di calcolo per l'AI entro il 2030",
+          "url": "https://ansa.it/sito/notizie/economia/2026/11/30/lue-punta-al-15-della-capacita-globale-di-calcolo-ia-entro-il-2030_e71c88c3-8629-4edb-95d0-bb9eca416cf2.html"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-01T07:15:00+01:00"
+}

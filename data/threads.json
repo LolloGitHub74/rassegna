@@ -123,7 +123,7 @@
         "manovra-2027"
       ],
       "status": "aperto",
-      "summary": "A ottobre la bolletta del gas è salita del 9,1%, un record secondo i consumatori, e contro il carovita ci sono stati cortei in varie città. Dopo due rinvii, il 9 novembre il governo ha approvato il decreto Bollette con un tetto al prezzo del gas usato per produrre elettricità.",
+      "summary": "A ottobre la bolletta del gas è salita del 9,1%, un record secondo i consumatori, e contro il carovita ci sono stati cortei in varie città. Dopo due rinvii, il 9 novembre il governo ha approvato il decreto Bollette con un tetto al prezzo del gas usato per produrre elettricità. A novembre, secondo l'Istat, l'inflazione è rimasta al 5,5%, spinta dall'energia.",
       "theme": "economia",
       "title": "Caro vita e bollette"
     },
@@ -149,7 +149,7 @@
       "created": "2026-11-10",
       "id": "strage-cracovia",
       "related": [],
-      "status": "aperto",
+      "status": "chiuso",
       "summary": "Il 7 novembre un giovane polacco ha sparato sulla folla in piazza del Mercato a Cracovia, uccidendo sei persone; in casa sua sono stati trovati altri tre corpi. Illesi gli studenti italiani presenti. L'attentatore è morto in ospedale e la procura indaga per terrorismo.",
       "theme": "sicurezza",
       "title": "La strage di Cracovia"
@@ -169,7 +169,7 @@
       "created": "2026-11-10",
       "id": "stadio-san-siro",
       "related": [],
-      "status": "aperto",
+      "status": "chiuso",
       "summary": "Il progetto del nuovo stadio di Inter e Milan e della parziale demolizione del Meazza divide la città. Il candidato sindaco Calabresi propone di salvare il Meazza; il Consiglio comunale ha chiesto di valutare anche l'impatto sanitario, contro il parere della giunta.",
       "theme": "politica",
       "title": "Milano, il futuro di San Siro"
@@ -206,7 +206,7 @@
       "id": "inchiesta-via-damelio",
       "related": [],
       "status": "aperto",
-      "summary": "La procura di Caltanissetta indaga sul depistaggio delle indagini sulla strage di via D'Amelio del 1992, in cui fu ucciso Paolo Borsellino, e sulla scomparsa della sua agenda rossa. L'ex capo della Polizia Gianni De Gennaro, indagato e perquisito a metà novembre, si è tolto la vita il 21 novembre. In una lettera accusa il procuratore che lo indagava; la politica si divide sull'inchiesta.",
+      "summary": "La procura di Caltanissetta indaga sul depistaggio delle indagini sulla strage di via D'Amelio del 1992, in cui fu ucciso Paolo Borsellino, e sulla scomparsa della sua agenda rossa. L'ex capo della Polizia Gianni De Gennaro, indagato e perquisito a metà novembre, si è tolto la vita il 21 novembre, lasciando una lettera contro il procuratore. Dopo i funerali, la Direzione nazionale antimafia riunisce le procure.",
       "theme": "sicurezza",
       "title": "Via D'Amelio e l'agenda rossa di Borsellino"
     }

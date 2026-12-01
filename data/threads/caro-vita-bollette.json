@@ -55,6 +55,15 @@
       "summary": "Il prezzo sale per le previsioni di temperature basse, che metterebbero sotto pressione stoccaggi già ridotti dallo stop di alcune esportazioni.",
       "title": "Gas oltre i 93 euro: l'ondata di freddo minaccia le scorte",
       "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/23/il-prezzo-del-gas-oltre-93-euro-con-ondata-di-freddo-che-minaccia_d7287258-db2e-40ab-876f-4dd4dc56f593.html"
+    },
+    {
+      "added": "2026-12-01",
+      "date": "2026-12-01",
+      "section": "Economia e lavoro",
+      "source": "ANSA",
+      "summary": "Pesano ancora i prezzi dell'energia, mentre l'inflazione di fondo scende all'1,8%. La fiducia delle famiglie sale, quella delle imprese cala in tutti i settori.",
+      "title": "Istat, a novembre inflazione ferma al 5,5%. Sale la fiducia dei consumatori",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/11/30/istat-a-novembre-sale-fiducia-consumatori-cala-per-imprese_019bda31-b785-4afc-8edf-d8ce0cf4a066.html"
     }
   ],
   "related": [
@@ -64,7 +73,7 @@
     }
   ],
   "status": "aperto",
-  "summary": "A ottobre la bolletta del gas è salita del 9,1%, un record secondo i consumatori, e contro il carovita ci sono stati cortei in varie città. Dopo due rinvii, il 9 novembre il governo ha approvato il decreto Bollette con un tetto al prezzo del gas usato per produrre elettricità.",
+  "summary": "A ottobre la bolletta del gas è salita del 9,1%, un record secondo i consumatori, e contro il carovita ci sono stati cortei in varie città. Dopo due rinvii, il 9 novembre il governo ha approvato il decreto Bollette con un tetto al prezzo del gas usato per produrre elettricità. A novembre, secondo l'Istat, l'inflazione è rimasta al 5,5%, spinta dall'energia.",
   "theme": "economia",
   "title": "Caro vita e bollette"
 }
