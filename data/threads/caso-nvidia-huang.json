@@ -73,6 +73,15 @@
       "summary": "Dopo una revisione sulla sicurezza il consiglio riporta il fondatore al vertice; Nvidia recupera oltre il 30% in un giorno, mentre Anthropic chiude in calo.",
       "title": "Nvidia, Huang torna alla guida: il titolo vola e trascina la tecnologia",
       "url": "https://cnbc.com/2026/11/23/anthropic-nvidia-shares.html"
+    },
+    {
+      "added": "2026-12-02",
+      "date": "2026-12-02",
+      "section": "Tecnologia e AI",
+      "source": "ANSA",
+      "summary": "Undici ore di audizione a porte chiuse alla Camera sul caso della presunta spia cinese. Giovedì Huang testimonia in seduta pubblica al Senato sui controlli all'export.",
+      "title": "Nvidia, Huang al Congresso: è stato Vance a chiedere al board il suo ritorno",
+      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/02/huang-e-stato-vance-a-chiamare-il-board-di-nvidia-per-farmi-tornare_4185fafc-9159-4ea3-9908-4be7cb9537a4.html"
     }
   ],
   "related": [
@@ -82,7 +91,7 @@
     }
   ],
   "status": "aperto",
-  "summary": "A novembre il fondatore di Nvidia Jensen Huang ha ammesso una relazione con una manager ritenuta una spia cinese: indagini del cda, dell'Fbi e del Congresso Usa, poi le dimissioni il 12 novembre. Con la Sec che indaga anche sui conti, il titolo ha vissuto la settimana peggiore dal 2008. Il 23 novembre, dopo una revisione sulla sicurezza, il cda lo ha riportato alla guida.",
+  "summary": "A novembre il fondatore di Nvidia Jensen Huang ha ammesso una relazione con una manager ritenuta una spia cinese: indagini del cda, dell'Fbi e del Congresso Usa, poi le dimissioni il 12 novembre. Il 23 novembre, dopo una revisione sulla sicurezza, il cda lo ha riportato alla guida. Il 1° dicembre, sentito per undici ore alla Camera Usa, ha detto che fu il vicepresidente Vance a chiamare il board.",
   "theme": "tech",
   "title": "Nvidia, il caso Huang"
 }

@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-02",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il centrosinistra accelera sul programma comune: venerdì riunione online dei capigruppo su Ucraina e patrimoniale. Speranza: chiuderemo entro dieci giorni.",
+          "thread": {
+            "added": "2026-12-02",
+            "id": "centrosinistra-alleanza"
+          },
+          "title": "Campo largo, venerdì vertice dei capigruppo sul programma",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/01/venerdi-riunione-dei-capigruppo-del-campo-largo-sul-programma_a51027ee-638a-40c6-9d20-27a448908057.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "A Rainews24 una giornalista ritira la firma da un servizio su Rampelli e il condono; su Report accuse di controlli sulle fonti. Usigrai protesta, Unirai la contesta.",
+          "title": "Rai, bufera sui casi Spotlight e Report: «Violata l'autonomia editoriale»",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/01/bufera-rai-tra-casi-spotlight-e-report-violata-lautonomia-editoriale_cec1638d-69b6-48de-8f1a-6379415466d3.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "L'Istat corregge di un decimo la crescita dell'economia italiana tra luglio e settembre: +0,1% sul trimestre precedente e +0,9% rispetto a un anno prima.",
+          "title": "Istat, il Pil del terzo trimestre rivisto al rialzo: +0,1%",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/01/istat-pil-terzo-trimestre-rivisto-al-rialzo-a-01_5708c943-3768-4f3f-9d06-8831bfef1c4a.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Secondo il rapporto di Facile.it e Consumerismo No Profit, per le feste le famiglie italiane spenderanno l'8,4% in più rispetto allo scorso anno.",
+          "title": "Natale, spesa degli italiani a 17,8 miliardi: +8,4%",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/01/facile.it-spese-di-natale-salgono-a-178-miliardi-l84-in-piu_150ce212-f77a-4f13-9ff7-78a088958938.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "L'agenzia di rating alza al 3,3% la stima di crescita globale per quest'anno, ma avverte che lo shock energetico continua a spingere i prezzi.",
+          "title": "S&P: la crescita mondiale resta solida, l'inflazione è vicina al picco",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/01/sp-crescita-globale-resta-solida-inflazione-vicina-al-picco_afdd0d38-9c6f-458d-bc9d-12cb3634c5a6.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Le procure che indagano sul caso De Gennaro si sono riunite alla Direzione nazionale antimafia per coordinarsi. Il 17 dicembre è fissata l'udienza al Riesame.",
+          "thread": {
+            "added": "2026-12-02",
+            "id": "inchiesta-via-damelio"
+          },
+          "title": "Depistaggi su via D'Amelio, alla Dna il chiarimento tra le tre procure",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/indagini-sui-depistaggi-alla-dna-il-chiarimento-tra-le-tre-procure_a0f28417-5e09-4e17-baf5-6a29f9f22afe.html"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il leader dell'opposizione annuncia un'intesa per formare il nuovo governo. Trump ad Axios: «Ottima conversazione con Eisenkot». A Gerusalemme corteo pro-Netanyahu.",
+          "title": "Israele, Eisenkot: accordo con tutti i partiti del blocco del cambiamento",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/01/eisenkot-raggiunto-accordo-con-tutti-i-partiti-del-change-bloc-pronti_3f5dc442-53ae-4217-9603-abe42fa1ff6c.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Il leader dei Popolari avvia il confronto per il nuovo esecutivo dopo la vittoria elettorale. Vox chiede prima un accordo sul programma.",
+          "title": "Spagna, Feijóo apre le trattative: «La mia missione è un governo stabile»",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/01/feijoo-apre-il-tavolo-la-mia-missione-un-governo-stabile_35c5c8d0-5893-4fdb-8108-9f213a19138d.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Undici ore di audizione a porte chiuse alla Camera sul caso della presunta spia cinese. Giovedì Huang testimonia in seduta pubblica al Senato sui controlli all'export.",
+          "thread": {
+            "added": "2026-12-02",
+            "id": "caso-nvidia-huang"
+          },
+          "title": "Nvidia, Huang al Congresso: è stato Vance a chiedere al board il suo ritorno",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/02/huang-e-stato-vance-a-chiamare-il-board-di-nvidia-per-farmi-tornare_4185fafc-9159-4ea3-9908-4be7cb9537a4.html"
+        },
+        {
+          "source": "Adnkronos",
+          "summary": "Dal 2 dicembre sono vietati i sistemi che generano immagini intime senza consenso o materiale pedopornografico; scade anche l'obbligo di marcare i contenuti sintetici.",
+          "title": "AI Act, da oggi in Europa vietate le app che «spogliano» le persone",
+          "url": "https://eurofocus.adnkronos.com/innovazione/parlamento-europeo-vieta-app-nudificazione-senza-consenso-novita-ai-act/"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [
+        {
+          "source": "Euronews",
+          "summary": "Il registro, presso il ministero della Giustizia, farà scattare subito la presa in carico dei servizi sociali. Sono almeno 3.500 gli orfani. Ora il testo passa al Senato.",
+          "title": "Orfani di femminicidio, la Camera approva all'unanimità il registro nazionale",
+          "url": "https://it.euronews.com/2026/12/01/orfani-di-femminicidio-la-camera-approva-allunanimita-il-registro-nazionale-cosa-prevede-l"
+        }
+      ],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-02T07:15:00+01:00"
+}
