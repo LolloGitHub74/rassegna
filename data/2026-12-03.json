@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-03",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "Sky TG24",
+          "summary": "In una sfida alle primarie la segretaria del Pd batterebbe il leader del M5S. Fratelli d'Italia resta primo partito, il Movimento 5 Stelle scende al 13,4%.",
+          "thread": {
+            "added": "2026-12-03",
+            "id": "centrosinistra-alleanza"
+          },
+          "title": "Sondaggio YouTrend, primarie del centrosinistra: Schlein al 56%, Conte al 44%",
+          "url": "https://tg24.sky.it/politica/2026/12/02/sondaggio-primarie-centrosinistra-schlein-conte"
+        },
+        {
+          "source": "Sky TG24",
+          "summary": "Le parole del ministro della Giustizia sul legame tra sovraffollamento e suicidi in cella scatenano le opposizioni, che ne chiedono le dimissioni.",
+          "title": "Carceri, bufera su Nordio per le frasi su sovraffollamento e suicidi",
+          "url": "https://tg24.sky.it/politica/video/2026/12/02/sovraffollamento-carceri-nordio-1144780"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il tasso di occupazione resta al 63%, mentre la disoccupazione sale al 6,5%. Il saldo positivo del mese nasconde un forte calo dell'occupazione femminile.",
+          "title": "Istat, a ottobre 14mila occupati in più, ma le donne calano di 42mila",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/02/a-ottobre-14mila-occupati-sul-mese-ma-per-donne-42mila_f19d6e16-293e-4c42-8cae-f5eceaea30bb.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Via libera dell'Autorità garante della concorrenza all'operazione, a patto che Intesa Sanpaolo ceda numerosi sportelli.",
+          "title": "Banche, l'Antitrust dà il via libera con condizioni a Intesa su Mps",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/02/lantitrust-autorizza-con-condizioni-intesa-allacquisizione-di-mps_f7d08602-db0e-4605-83c1-869339a1252a.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Il testo garantisce un'integrazione al reddito ai lavoratori dell'ex Ilva e dell'indotto dal 1° ottobre 2026 al 30 giugno 2027. Ora torna al Senato.",
+          "thread": {
+            "added": "2026-12-03",
+            "id": "ex-ilva"
+          },
+          "title": "Ex Ilva, la Camera approva il decreto per i lavoratori",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/02/via-libera-della-camera-al-decreto-per-i-lavoratori-ex-ilva_5f4dd68e-8591-4c62-984e-a8193fabe16a.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "In commissione Giustizia alla Camera restano solo una proposta dei relatori e un emendamento sull'accesso dei minori ai social network.",
+          "title": "Decreto sicurezza, la maggioranza ritira i suoi emendamenti",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/02/dl-sicurezza-dai-marcatori-allo-stop-slle-borse-di-studio-la-maggioranza-ritira_2557a6b2-329e-4d1e-ac83-b3ff60323393.html"
+        },
+        {
+          "source": "Sky TG24",
+          "summary": "Dopo il vertice alla Direzione nazionale antimafia, le due procure condivideranno atti, documenti e nuovi elementi d'indagine.",
+          "thread": {
+            "added": "2026-12-03",
+            "id": "inchiesta-via-damelio"
+          },
+          "title": "Caso De Gennaro, le procure di Firenze e Caltanissetta lavoreranno insieme",
+          "update": true,
+          "url": "https://tg24.sky.it/cronaca/video/2026/12/02/de-gennaro-firenze-e-caltanissetta-lavoreranno-insieme-1144789"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Almeno otto morti nell'attacco russo sulla capitale. Alla ministeriale Nato Rubio appoggia l'idea polacca di intercettare i missili russi sull'Ucraina, ma manca il consenso.",
+          "thread": {
+            "added": "2026-12-03",
+            "id": "negoziati-ucraina"
+          },
+          "title": "Ucraina, raid su Kiev: droni davanti all'ambasciata tedesca. La Nato divisa",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/02/ucraina-raid-a-kiev-almeno-8-morti.-attacchi-davanti-allambasciata-tedesca-e-vicino_6b45f750-3b68-468f-876a-edc09ac7c2e7.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Il leader dell'opposizione va avanti nonostante l'alleato Naftali Bennett abbia minacciato all'ultimo di negare il suo sostegno al nuovo esecutivo.",
+          "title": "Israele, Eisenkot va avanti nel dialogo per formare il governo",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/02/eisenkot-prosegue-dialogo-per-formare-il-nuovo-governo-e-il-mio-impegno_008bf429-5c5b-4239-8fc4-3e4de4820ce5.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "L'investitore americano, a lungo alla guida di Berkshire Hathaway e tra gli uomini più ricchi del mondo, è morto a 96 anni.",
+          "title": "Usa, è morto Warren Buffett, il guru degli investimenti",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/02/e-morto-warren-buffett-il-guru-degli-investimenti_7458ae8d-11b2-415d-a92a-fccb6fd17b0b.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Con il divieto dell'AI Act in vigore da ieri, la Commissione europea mette sotto osservazione Google, Apple e Meta sulle app che generano immagini intime senza consenso.",
+          "title": "Deepfake sessuali, l'Ue chiede informazioni alle Big Tech",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/02/scure-sui-deepfake-sessuali-lue-chiede-informazioni-alle-big-tech-_7731c28b-a505-466b-818d-18f058d5d723.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "L'azienda pubblica in anteprima quattro studi su un metodo che in teoria potrebbe decifrare questi codici. I sistemi in uso oggi non risultano compromessi.",
+          "title": "Anthropic, un algoritmo teorico contro la futura crittografia post-quantistica",
+          "url": "https://www.ansa.it/canale_scienza/notizie/frontiere/2026/12/02/anthropic-rilascia-un-algoritmo-per-decifrare-la-crittografia-quantistica_b586ea4f-1c68-4664-b2fa-25f91bc87b22.html"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Al via il vertice mondiale dei Nobel per la Pace. José Ramos-Horta invita a considerare l'AI uno strumento e a non attribuirle tratti umani.",
+          "title": "Premi Nobel per la Pace, a Roma il summit dedicato all'intelligenza artificiale",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/02/premi-nobel-per-la-pace-al-via-il-summit-a-roma_692c912c-2ce5-4193-81cc-d1a37006563a.html"
+        }
+      ],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-03T07:15:00+01:00"
+}
