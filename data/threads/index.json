@@ -38,6 +38,36 @@
   ],
   "threads": [
     {
+      "count": 36,
+      "created": "2026-11-09",
+      "first": "2026-11-03",
+      "id": "manovra-2027",
+      "last": "2026-12-04",
+      "status": "aperto",
+      "theme": "economia",
+      "title": "Manovra 2027"
+    },
+    {
+      "count": 8,
+      "created": "2026-11-09",
+      "first": "2026-11-03",
+      "id": "caro-vita-bollette",
+      "last": "2026-12-04",
+      "status": "aperto",
+      "theme": "economia",
+      "title": "Caro vita e bollette"
+    },
+    {
+      "count": 10,
+      "created": "2026-11-10",
+      "first": "2026-11-09",
+      "id": "caso-nvidia-huang",
+      "last": "2026-12-04",
+      "status": "aperto",
+      "theme": "tech",
+      "title": "Nvidia, il caso Huang"
+    },
+    {
       "count": 6,
       "created": "2026-11-09",
       "first": "2026-11-04",
@@ -78,16 +108,6 @@
       "title": "Via D'Amelio e l'agenda rossa di Borsellino"
     },
     {
-      "count": 9,
-      "created": "2026-11-10",
-      "first": "2026-11-09",
-      "id": "caso-nvidia-huang",
-      "last": "2026-12-02",
-      "status": "aperto",
-      "theme": "tech",
-      "title": "Nvidia, il caso Huang"
-    },
-    {
       "count": 12,
       "created": "2026-11-09",
       "first": "2026-11-03",
@@ -96,26 +116,6 @@
       "status": "aperto",
       "theme": "esteri",
       "title": "Crisi tra Iran e Stati Uniti"
-    },
-    {
-      "count": 7,
-      "created": "2026-11-09",
-      "first": "2026-11-03",
-      "id": "caro-vita-bollette",
-      "last": "2026-12-01",
-      "status": "aperto",
-      "theme": "economia",
-      "title": "Caro vita e bollette"
-    },
-    {
-      "count": 35,
-      "created": "2026-11-09",
-      "first": "2026-11-03",
-      "id": "manovra-2027",
-      "last": "2026-11-30",
-      "status": "aperto",
-      "theme": "economia",
-      "title": "Manovra 2027"
     },
     {
       "count": 2,

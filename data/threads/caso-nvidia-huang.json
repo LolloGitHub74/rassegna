@@ -82,6 +82,15 @@
       "summary": "Undici ore di audizione a porte chiuse alla Camera sul caso della presunta spia cinese. Giovedì Huang testimonia in seduta pubblica al Senato sui controlli all'export.",
       "title": "Nvidia, Huang al Congresso: è stato Vance a chiedere al board il suo ritorno",
       "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/02/huang-e-stato-vance-a-chiamare-il-board-di-nvidia-per-farmi-tornare_4185fafc-9159-4ea3-9908-4be7cb9537a4.html"
+    },
+    {
+      "added": "2026-12-04",
+      "date": "2026-12-04",
+      "section": "Tecnologia e AI",
+      "source": "Adnkronos",
+      "summary": "In audizione pubblica il ceo ammette il contrabbando e di aver violato il codice di condotta, ma nega che Megaspeed abbia dirottato chip verso Pechino.",
+      "title": "Nvidia, Huang al Senato Usa: computer con chip Nvidia contrabbandati in Cina",
+      "url": "https://www.adnkronos.com/internazionale/esteri/scandalo-nvidia-audizione-huang-senato-usa_22GmwVgJxqNKr3T1j061sS"
     }
   ],
   "related": [
@@ -91,7 +100,7 @@
     }
   ],
   "status": "aperto",
-  "summary": "A novembre il fondatore di Nvidia Jensen Huang ha ammesso una relazione con una manager ritenuta una spia cinese: indagini del cda, dell'Fbi e del Congresso Usa, poi le dimissioni il 12 novembre. Il 23 novembre, dopo una revisione sulla sicurezza, il cda lo ha riportato alla guida. Il 1° dicembre, sentito per undici ore alla Camera Usa, ha detto che fu il vicepresidente Vance a chiamare il board.",
+  "summary": "A novembre il fondatore di Nvidia Jensen Huang ha ammesso una relazione con una manager ritenuta una spia cinese: indagini del cda, dell'Fbi e del Congresso Usa, poi le dimissioni il 12 novembre. Il 23 novembre, dopo una revisione sulla sicurezza, il cda lo ha riportato alla guida. Il 1° dicembre, sentito per undici ore alla Camera Usa, ha detto che fu il vicepresidente Vance a chiamare il board. Il 3 dicembre, in audizione pubblica al Senato, ha ammesso che computer con chip Nvidia vengono contrabbandati in Cina.",
   "theme": "tech",
   "title": "Nvidia, il caso Huang"
 }

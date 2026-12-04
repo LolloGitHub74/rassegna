@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-04",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Nella segreteria entrano tra gli altri Giorgetti, Molinari, Stefani e Lorenzo Fontana; Durigon, Cisint e Sardone diventano vicesegretari federali.",
+          "title": "Lega, Salvini nomina la nuova segreteria politica",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/03/nella-segreteria-politica-della-lega-giorgetti-molinari-stefani-e-lorenzo-fontana_b1f54452-8b84-483b-ac41-532d954b0ab3.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il governo presenta alla Camera un primo pacchetto di modifiche alla legge di bilancio, tra cui un fondo per la difesa da minacce ibride e cybersicurezza.",
+          "thread": {
+            "added": "2026-12-04",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, i primi 20 emendamenti del governo: fondi contro le minacce ibride",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/03/manovra-arrivano-20-emendamenti-del-governo-fondi-contro-minacce-ibride-e-cybersicurezza_34ee234d-d663-42d0-a401-9e2ffabf4b09.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Tra i Paesi Ocse l'Italia registra la crescita più marcata dei prezzi: a ottobre l'inflazione è salita al 5,5%, il livello più alto da luglio 2023.",
+          "thread": {
+            "added": "2026-12-04",
+            "id": "caro-vita-bollette"
+          },
+          "title": "Ocse, l'Italia ha l'aumento d'inflazione più forte: 5,5% a ottobre",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/03/ocse-italia-record-per-aumento-inflazione-sale-al-55-ad-ottobre_e3918e36-8ac2-49c8-8196-cc2f3f8e5ff1.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il giudice dell'udienza preliminare manda a processo otto imputati nel procedimento da cui sono partite le inchieste sull'urbanistica milanese.",
+          "title": "Urbanistica a Milano, otto a processo nella prima inchiesta, 18 prosciolti",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/03/urbanistica-milano-gup-otto-a-processo-e-18-prosciolti_affc17b3-bad1-40f1-b5d5-6a5348ae5326.html"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il fronte di Bennett si spacca: sei deputati negozieranno da soli con Eisenkot. Secondo i media, intesa anche con gli ultraortodossi su una nuova legge sulla leva.",
+          "title": "Israele, sei deputati lasciano Bennett per trattare direttamente con Eisenkot",
+          "update": true,
+          "url": "https://www.ansa.it/ansamed/it/notizie/rubriche/politica/2026/12/03/deputati-partito-bennett-lo-abbandonano-per-negoziare-direttamente-con-eisenkot_6371a915-3682-498f-a1a3-1de1d1d79dd2.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "Adnkronos",
+          "summary": "In audizione pubblica il ceo ammette il contrabbando e di aver violato il codice di condotta, ma nega che Megaspeed abbia dirottato chip verso Pechino.",
+          "thread": {
+            "added": "2026-12-04",
+            "id": "caso-nvidia-huang"
+          },
+          "title": "Nvidia, Huang al Senato Usa: computer con chip Nvidia contrabbandati in Cina",
+          "update": true,
+          "url": "https://www.adnkronos.com/internazionale/esteri/scandalo-nvidia-audizione-huang-senato-usa_22GmwVgJxqNKr3T1j061sS"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Dopo un allarme dell'Nsa, una coalizione di aziende tra cui Anthropic, Microsoft e OpenAI chiede di adottare il prima possibile sistemi di crittografia avanzata.",
+          "title": "Crittografia, le Big Tech Usa: adottare al più presto sistemi più avanzati",
+          "update": true,
+          "url": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/03/big-tech-usa-adottare-prima-possibile-sistemi-crittografia-avanzata_919446f2-7e6d-4933-b100-10390e0bf838.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Un tribunale di San Paolo condanna Google a pagare circa 330mila euro per video su YouTube con medici inesistenti generati dall'AI. Le associazioni faranno ricorso.",
+          "title": "Brasile, Google condannata per i falsi medici creati con l'AI",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/03/google-condannata-in-brasile-a-pagare-330.000-euro-per-falsi-medici-creati_7ebc8e13-6951-4966-a310-41905f47c5f5.html"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Le autorità dichiarano morti i 3.915 dispersi dell'alluvione del 26 agosto. La forza del disastro è attribuita in gran parte al riscaldamento globale, che fonde i ghiacciai.",
+          "title": "Nepal, il bilancio dell'inondazione sull'Himalaya sale a 5.366 morti",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/inondazione-sullhimalaya-il-bilancio-ufficiale-in-nepal-sale-a-5.366-morti_bda73e7d-8515-48cb-a37c-206e3996aab4.html"
+        }
+      ],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-04T07:15:00+01:00"
+}
