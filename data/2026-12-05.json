@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-05",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il ministro dell'Interno cita il Rapporto Censis e rivendica il calo degli sbarchi, scesi dell'81% rispetto al primo anno di governo.",
+          "title": "Migranti, Piantedosi: espulsioni in aumento del 21% nel primo semestre",
+          "url": "https://www.ansa.it/ansamed/it/notizie/rubriche/politica/2026/12/04/piantedosi-21-migranti-espulsi-nel-primo-semestre-del-2026_5ba44eb5-45c7-49cc-93c1-0e43e5da1c3a.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Taglio del nastro con Arianna Meloni, Donzelli e La Russa. Il presidente del Senato la definisce una festa e non un'iniziativa di campagna elettorale.",
+          "title": "Atreju al via a Roma: la festa di Fratelli d'Italia fino al 13 dicembre",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/04/taglio-del-nastro-ad-atreju-al-via-con-arianna-meloni-donzelli-e-la-russa_11eeb4fe-e646-4f18-a825-c1a4942aca81.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Approvato il contratto 2025-2027 per oltre 590mila lavoratori della sanità, con 1.226 euro medi di arretrati. Meloni parla di un altro passo avanti.",
+          "title": "Sanità, il Cdm rinnova il contratto: aumenti medi di 209 euro al mese",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/04/meloni-da-cdm-altro-passo-avanti-per-chi-lavora-nella-sanita._90a61fe8-1f84-4e4d-8abf-1cfc579549fe.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "L'organizzazione rivede leggermente al ribasso la crescita dell'Italia per quest'anno e prevede un ulteriore rallentamento l'anno prossimo.",
+          "title": "Ocse, Pil italiano allo 0,8% nel 2026 e allo 0,6% nel 2027",
+          "url": "https://ansa.it/sito/notizie/topnews/2026/12/04/ocse-pil-italia-allo-08-nel-2026-rallenta-allo-06-nel-2027_78d44eb2-0ed1-4d2c-b5c8-461e367e7eed.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Le vendite di beni alimentari scendono ancora in volume rispetto a settembre; il commercio al dettaglio nel complesso cala dello 0,7%.",
+          "thread": {
+            "added": "2026-12-05",
+            "id": "caro-vita-bollette"
+          },
+          "title": "Istat, a ottobre ancora in calo le vendite di alimentari: -0,9%",
+          "url": "https://ansa.it/sito/notizie/economia/pmi/2026/12/04/istat-a-ottobre-ancora-in-calo-i-consumi-alimentari-09-su-settembre_8ead7e94-15f2-4f97-b90f-f5fa823ed5af.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Perquisite casa e ufficio dell'ufficiale, che fu consulente della procura di Vigevano sull'omicidio di Chiara Poggi. Per i pm di Pavia l'assassino è Andrea Sempio.",
+          "title": "Garlasco, indagato il colonnello del Ris Marino",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/garlasco-indagato-il-colonnello-del-ris-dei-carabinieri-marino-_a9bebcab-6e60-4165-9b7e-4955ef519541.html"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "L'incaricato punta a un esecutivo il più ampio possibile la prossima settimana; altrimenti porterà al voto un governo d'emergenza nazionale.",
+          "title": "Israele, Eisenkot pronto a un governo di minoranza se salta l'accordo",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/04/eisenkot-pronto-a-far-votare-esecutivo-di-minoranza-se-manca-accordo-con-gli_a8092dd4-25ab-49b5-aa59-ea36855fe059.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Il partito al potere non presenterà un candidato contro quello sostenuto dagli studenti alle elezioni del 27 dicembre e chiede ai sostenitori di boicottare il voto.",
+          "title": "Serbia, Vucic: il nostro partito non parteciperà alle presidenziali",
+          "url": "https://www.ansa.it/nuova_europa/it/notizie/rubriche/politica/2026/12/04/vucic-non-parteciperemo-alle-presidenziali-e-non-sosterremo-candidati_a6b212a3-3dd9-4a40-a790-9124f41fbd41.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "I mercati asiatici chiudono in forte calo per i nuovi timori sugli investimenti nell'intelligenza artificiale; attese in ribasso anche per Europa e Wall Street.",
+          "thread": {
+            "added": "2026-12-05",
+            "id": "bolla-ai"
+          },
+          "title": "Borse asiatiche in profondo rosso, pesano ancora i dubbi sull'AI",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/borsa-asia-in-profondo-rosso-pesa-ancora-lintelligenza-artificiale_3ecadbf1-83f9-40c6-8580-9a8010634879.html"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [
+        {
+          "source": "Quotidiano Nazionale",
+          "summary": "In piazza del Popolo associazioni e Comuni chiedono di mettere il clima in cima all'agenda politica e di accelerare l'uscita dai fossili. Schlein annuncia la presenza del Pd.",
+          "title": "Clima, oggi a Roma la manifestazione nazionale «La Terra chiamò»",
+          "url": "https://www.quotidiano.net/ultimaora/schlein-sabato-in-piazza-con-be916651"
+        }
+      ],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [
+        {
+          "source": "Leggo",
+          "summary": "Il 60° Rapporto Censis descrive un Paese con più disuguaglianze: crescono gli inattivi under 35 e il 71,7% vede uno scarto tra diritti scritti e diritti reali.",
+          "title": "Rapporto Censis, giovani soli e in ansia: un italiano su cinque taglia sul cibo",
+          "url": "https://www.leggo.it/schede/04_dicembre_2026_rapporto_censis_giovani_soli_poverta_ceto_medio_italia-salari_al_palo_e_tagli-3-9931260.html"
+        }
+      ],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-05T07:15:00+01:00"
+}

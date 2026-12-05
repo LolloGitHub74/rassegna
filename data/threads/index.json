@@ -38,6 +38,26 @@
   ],
   "threads": [
     {
+      "count": 5,
+      "created": "2026-11-09",
+      "first": "2026-11-03",
+      "id": "bolla-ai",
+      "last": "2026-12-05",
+      "status": "aperto",
+      "theme": "tech",
+      "title": "AI e Borsa, il crollo dei titoli"
+    },
+    {
+      "count": 9,
+      "created": "2026-11-09",
+      "first": "2026-11-03",
+      "id": "caro-vita-bollette",
+      "last": "2026-12-05",
+      "status": "aperto",
+      "theme": "economia",
+      "title": "Caro vita e bollette"
+    },
+    {
       "count": 36,
       "created": "2026-11-09",
       "first": "2026-11-03",
@@ -46,16 +66,6 @@
       "status": "aperto",
       "theme": "economia",
       "title": "Manovra 2027"
-    },
-    {
-      "count": 8,
-      "created": "2026-11-09",
-      "first": "2026-11-03",
-      "id": "caro-vita-bollette",
-      "last": "2026-12-04",
-      "status": "aperto",
-      "theme": "economia",
-      "title": "Caro vita e bollette"
     },
     {
       "count": 10,
@@ -160,32 +170,12 @@
     {
       "count": 4,
       "created": "2026-11-09",
-      "first": "2026-11-03",
-      "id": "bolla-ai",
-      "last": "2026-11-21",
-      "status": "aperto",
-      "theme": "tech",
-      "title": "AI e Borsa, il crollo dei titoli"
-    },
-    {
-      "count": 4,
-      "created": "2026-11-09",
       "first": "2026-11-07",
       "id": "nomina-anac",
       "last": "2026-11-19",
       "status": "aperto",
       "theme": "politica",
       "title": "La nomina all'Anac"
-    },
-    {
-      "count": 7,
-      "created": "2026-11-09",
-      "first": "2026-11-06",
-      "id": "allarmi-bomba-europa",
-      "last": "2026-11-14",
-      "status": "aperto",
-      "theme": "sicurezza",
-      "title": "Falsi allarmi bomba"
     },
     {
       "count": 6,
@@ -196,6 +186,16 @@
       "status": "chiuso",
       "theme": "ambiente",
       "title": "Cop31, la conferenza sul clima di Antalya"
+    },
+    {
+      "count": 7,
+      "created": "2026-11-09",
+      "first": "2026-11-06",
+      "id": "allarmi-bomba-europa",
+      "last": "2026-11-14",
+      "status": "chiuso",
+      "theme": "sicurezza",
+      "title": "Falsi allarmi bomba"
     },
     {
       "count": 2,
