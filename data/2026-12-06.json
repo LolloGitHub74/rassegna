@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-06",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Dal palco del Circo Massimo la premier va all'attacco dell'opposizione. Schlein le rinfaccia le promesse non mantenute, a partire dai centri in Albania.",
+          "title": "Atreju, Meloni attacca il centrosinistra. Le opposizioni: «Dice solo bugie»",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/05/laffondo-del-centrosinistra-meloni-lontana-dal-paese-dice-solo-bugie_963a90b0-b3bf-4876-889a-921e6e7de8a0.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Ad Atreju la premier annuncia un nuovo pacchetto contro il caro energia, che dovrebbe essere pronto nelle prossime settimane.",
+          "thread": {
+            "added": "2026-12-06",
+            "id": "caro-vita-bollette"
+          },
+          "title": "Bollette, Meloni annuncia un nuovo intervento da 2,5 miliardi",
+          "url": "https://ansa.it/sito/notizie/topnews/2026/12/05/meloni-in-arrivo-un-nuovo-intervento-da-25-miliardi-contro-il-caro-bollette_2b5338a3-6783-464d-9c55-8475fbef98e0.html"
+        },
+        {
+          "source": "Quotidiano Nazionale",
+          "summary": "Il contratto per gennaio chiude a 80,2 euro al megawattora, terzo calo settimanale di fila. Il Qatar valuta di prolungare di tre anni la forza maggiore sul gas liquido.",
+          "thread": {
+            "added": "2026-12-06",
+            "id": "caro-vita-bollette"
+          },
+          "title": "Gas, cala la domanda in Asia e il prezzo scende in Europa",
+          "url": "https://www.quotidiano.net/economia/ultimaora/ansa-cala-la-domanda-di-cabab69d"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Entro Natale la tredicesima arriverà a quasi 36,4 milioni di italiani; i pensionati l'hanno già ricevuta. Per i regali la spesa stimata è di 10 miliardi.",
+          "title": "Cgia, la tredicesima del 2026 vale 44,2 miliardi",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/05/cgia-mestre-la-tredicesima-del-2026-vale-442-miliardi_164da832-5c30-4aa7-814d-3184ec6acf38.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "A nome dei 27, l'Alta rappresentante Kaja Kallas condanna gli attacchi continui e sistematici della Russia contro civili e infrastrutture civili in tutta l'Ucraina.",
+          "thread": {
+            "added": "2026-12-06",
+            "id": "negoziati-ucraina"
+          },
+          "title": "Ucraina, l'Ue: gli attacchi russi sui civili possono essere crimini di guerra",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/ue-attacchi-sistematici-russi-sui-civili-in-ucraina-possibili-crimini-di-guerra_06eb4684-3b3f-4987-85c2-8565bc9faaf9.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Parlamento europeo e Consiglio puntano a chiudere mercoledì il negoziato sulla moneta digitale; da decidere l'accesso per chi è colpito da sanzioni di Paesi terzi.",
+          "title": "Euro digitale, Ue verso l'intesa. Resta il nodo dei soggetti sanzionati",
+          "url": "https://ansa.it/sito/notizie/economia/2026/12/05/verso-lintesa-ue-sulleuro-digitale-resta-il-nodo-dellaccesso-per-i-sanzionati_a073ffc1-3818-4404-976b-194be67263e6.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "L'Agenzia per la cybersicurezza nazionale invita pubbliche amministrazioni e imprese ad adottare sistemi di crittografia post-quantistica.",
+          "thread": {
+            "added": "2026-12-06",
+            "id": "attacchi-informatici-italia"
+          },
+          "title": "Agenzia cyber: rafforzare la crittografia contro le minacce dell'AI",
+          "url": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/05/il-richiamo-dellagenzia-nazionale-rafforzare-i-sistemi-digitali-protetti-da-crittografia_10c0c52a-9a8a-4d5f-8934-d6c6e021ad2b.html"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Secondo gli organizzatori, 20mila persone in piazza del Popolo. Presentata una dichiarazione con richieste su rinnovabili, adattamento e tassa sugli extraprofitti fossili.",
+          "title": "Clima, migliaia in piazza a Roma per «La Terra chiamò»",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/05/migliaia-in-piazza-a-roma-per-la-terra-chiamo-insieme-per-il-clima_59c749b1-9de7-4708-a92a-ba83498c2fdd.html"
+        }
+      ],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-06T07:15:00+01:00"
+}

@@ -82,6 +82,24 @@
       "summary": "Le vendite di beni alimentari scendono ancora in volume rispetto a settembre; il commercio al dettaglio nel complesso cala dello 0,7%.",
       "title": "Istat, a ottobre ancora in calo le vendite di alimentari: -0,9%",
       "url": "https://ansa.it/sito/notizie/economia/pmi/2026/12/04/istat-a-ottobre-ancora-in-calo-i-consumi-alimentari-09-su-settembre_8ead7e94-15f2-4f97-b90f-f5fa823ed5af.html"
+    },
+    {
+      "added": "2026-12-06",
+      "date": "2026-12-06",
+      "section": "Economia e lavoro",
+      "source": "ANSA",
+      "summary": "Ad Atreju la premier annuncia un nuovo pacchetto contro il caro energia, che dovrebbe essere pronto nelle prossime settimane.",
+      "title": "Bollette, Meloni annuncia un nuovo intervento da 2,5 miliardi",
+      "url": "https://ansa.it/sito/notizie/topnews/2026/12/05/meloni-in-arrivo-un-nuovo-intervento-da-25-miliardi-contro-il-caro-bollette_2b5338a3-6783-464d-9c55-8475fbef98e0.html"
+    },
+    {
+      "added": "2026-12-06",
+      "date": "2026-12-06",
+      "section": "Economia e lavoro",
+      "source": "Quotidiano Nazionale",
+      "summary": "Il contratto per gennaio chiude a 80,2 euro al megawattora, terzo calo settimanale di fila. Il Qatar valuta di prolungare di tre anni la forza maggiore sul gas liquido.",
+      "title": "Gas, cala la domanda in Asia e il prezzo scende in Europa",
+      "url": "https://www.quotidiano.net/economia/ultimaora/ansa-cala-la-domanda-di-cabab69d"
     }
   ],
   "related": [
@@ -91,7 +109,7 @@
     }
   ],
   "status": "aperto",
-  "summary": "A ottobre la bolletta del gas è salita del 9,1%, un record secondo i consumatori, e contro il carovita ci sono stati cortei in varie città. Dopo due rinvii, il 9 novembre il governo ha approvato il decreto Bollette con un tetto al prezzo del gas usato per produrre elettricità. A novembre, secondo l'Istat, l'inflazione è rimasta al 5,5%, spinta dall'energia.",
+  "summary": "A ottobre la bolletta del gas è salita del 9,1%, un record secondo i consumatori, e contro il carovita ci sono stati cortei in varie città. Dopo due rinvii, il 9 novembre il governo ha approvato il decreto Bollette con un tetto al prezzo del gas per l'elettricità. A novembre l'inflazione è rimasta al 5,5%; a dicembre il gas scende e Meloni annuncia un nuovo intervento da 2,5 miliardi.",
   "theme": "economia",
   "title": "Caro vita e bollette"
 }
