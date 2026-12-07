@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-07",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "I capigruppo della coalizione progressista aggiornano il confronto sul programma comune ai nodi ancora aperti, parlando di «spirito unitario».",
+          "thread": {
+            "added": "2026-12-07",
+            "id": "centrosinistra-alleanza"
+          },
+          "title": "Centrosinistra, rinviato a oggi il tavolo su Ucraina e patrimoniale",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/aggiornato-a-domani-il-tavolo-progressista-su-kiev-e-patrimoniale-spirito-unitario_59525262-94c8-4aec-b657-bb62d6357eae.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Dal palco della festa di Fratelli d'Italia la leader del Rassemblement National propone un nuovo allineamento delle forze di destra in Europa.",
+          "title": "Atreju, Le Pen chiede nuovi equilibri a destra nell'Ue",
+          "url": "https://ansa.it/europa/notizie/rubriche/altrenews/2026/12/06/ansa-focus-prove-di-nuovi-equilibri-in-ue-la-leader-di-rn-tenta-laffondo_f2814070-2e46-48ef-8764-301408a75773.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Una bozza di emendamento permette la sanatoria edilizia per silenzio-assenso anche nelle aree vincolate. La Lega spinge, l'intesa con FdI sui tempi è ancora da trovare.",
+          "thread": {
+            "added": "2026-12-07",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, il condono si allarga: silenzio-assenso anche con vincoli paesaggistici",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/bozza-condono-silenzio-assenso-anche-con-vincoli-paesaggistici_282e2161-5ae4-4273-ba35-b6e5e7660f19.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Si cercano le coperture: circa 500 milioni andrebbero alle indennità di medici e infermieri e 100 milioni alla prevenzione.",
+          "thread": {
+            "added": "2026-12-07",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, il governo punta a 600 milioni in più per la sanità",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/il-governo-lavora-per-aumentare-la-dote-della-sanita-si-punta-a-600-milioni_bdd660f9-976f-47b7-8b01-914821835d4f.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Secondo un'analisi di RimborsoAlVolo, bagagli e servizi aggiuntivi fanno lievitare il costo dei voli nazionali delle feste. Un Milano-Cagliari arriva a +256%.",
+          "title": "Voli di Natale, con i servizi extra il prezzo può salire fino al 406%",
+          "url": "https://ansa.it/sito/notizie/economia/2026/12/06/faro-sui-extra-costi-per-i-voli-con-servizi-aggiuntivi-prezzo_76bf15fa-a236-421f-a680-df5a8ee0b14b.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "L'incaricato Gadi Eisenkot comunica al presidente Herzog di aver formato il nuovo esecutivo, che presenterà alla Knesset per il voto di fiducia.",
+          "title": "Israele, Eisenkot annuncia a Herzog il nuovo governo",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/eisenkot-annuncia-a-herzog-il-nuovo-governo_c6372f70-02ca-4c3f-9258-1f14cc4447ba.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Ricevendo ad Amburgo il premio Marion Dönhoff, l'ex presidente della Bce avverte che la debolezza politica di molti governi europei nasce dall'immobilismo.",
+          "title": "Draghi: i governi europei sono deboli per colpa dell'inazione",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_50f8d5bc-e73b-4857-b9ea-3099f7267b12.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Il comando centrale americano conferma che il caccia caduto vicino allo Stretto di Hormuz è stato colpito per errore da un altro velivolo Usa. Il pilota si è salvato.",
+          "thread": {
+            "added": "2026-12-07",
+            "id": "crisi-iran-usa"
+          },
+          "title": "Hormuz, gli Usa confermano: l'F-16 precipitato colpito da fuoco amico",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/gli-usa-confermano-lf-16-precipitato-a-hormuz-e-stato-colpito-da-fuoco-amico_9201064c-5a15-41a7-8a08-a72c4db4f928.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-07T07:15:00+01:00"
+}
