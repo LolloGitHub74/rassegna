@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-08",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Al tavolo dei capigruppo restano le distanze su Ucraina e tassa sui grandi patrimoni. Schlein insiste sull'unità; la coalizione attacca Atreju: «Divisi su Le Pen».",
+          "thread": {
+            "added": "2026-12-08",
+            "id": "centrosinistra-alleanza"
+          },
+          "title": "Centrosinistra, sprint sul programma ma Conte dice no alla patrimoniale",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/centrosinistra-cerca-sprint-su-programma-e-attacca-atreju-divisi-su-le-pen_1fad0dc3-7565-4e36-9e1a-89fd5e9f587e.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Per un Paese molto indebitato l'aumento dei tassi d'interesse «non è indolore», avverte il ministro dell'Economia: tra quest'anno e il prossimo pesa per 14 miliardi.",
+          "title": "Giorgetti: il rialzo dei tassi costerà all'Italia 14 miliardi in più",
+          "url": "https://ansa.it/sito/notizie/topnews/2026/12/07/giorgetti-aumento-tassi-non-e-indolore-pagheremo-gia-questanno-14-miliardi-in-piu_ca8a11d3-0003-45e6-af07-3fa0259278b5.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Secondo Worldline Italia, nella settimana di Black Friday e Cyber Monday le transazioni con carta sono salite del 12,3%; in testa il commercio non alimentare (+26%).",
+          "title": "Black Friday, i pagamenti digitali crescono del 12%",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/07/wordline-italia-in-settimana-black-friday-balzo-dei-pagamenti-digitali-12_7c60524e-d191-4c9a-a02c-585bbb8605fe.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "L'estremista di destra, coinvolto nelle inchieste sulla strage di piazza Fontana del 1969, è morto a 85 anni nella sua casa di Avellino.",
+          "title": "È morto Franco Freda, l'ideologo nero legato a piazza Fontana",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/morto-franco-freda-lestremista-nero_05424142-4592-484c-91bd-19b136b887cb.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "In Friuli Venezia Giulia una consigliera regionale è sanzionata per una manifestazione non preavvisata: sarebbe il primo caso per un consigliere regionale.",
+          "title": "Decreto sicurezza, multata una consigliera regionale per un sit-in",
+          "url": "https://ansa.it/sito/notizie/cronaca/2026/12/07/sit-in-non-preavvisato-sanzione-decreto-sicurezza-a-consigliera-fvg_18795ead-e7c1-430d-90bc-69bbb68f969e.html"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "L'accordo tra i gruppi centristi garantirebbe la rielezione di Roberta Metsola alla presidenza del Parlamento europeo nel rinnovo di metà mandato a gennaio.",
+          "title": "Eurocamera, verso un patto di coalizione tra Popolari, Socialisti e Renew",
+          "url": "https://ansa.it/sito/notizie/mondo/europa/2026/12/07/verso-un-patto-di-coalizione-tra-i-centristi-alleurocamera_ed887ded-e1f3-4caf-922c-8569ca4f5bb3.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "La banca centrale americana si prepara ad alzare i tassi mentre il presidente ne chiede il taglio. A ottobre l'inflazione negli Stati Uniti è salita al 3,8%.",
+          "title": "Usa, la Fed verso un nuovo aumento dei tassi nonostante Trump",
+          "url": "https://ansa.it/sito/notizie/topnews/2026/12/07/la-fed-verso-laumento-dei-tassi-trump-alla-finestra_904d81d5-dc8b-4e25-8edb-1d0c81630b09.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "La misura dovrebbe garantire un gettito di circa 7 miliardi di reais, pari a 1,13 miliardi di euro, nel 2027.",
+          "title": "Brasile, il governo Lula propone una tassa sulle grandi aziende tecnologiche",
+          "url": "https://ansa.it/sito/notizie/topnews/2026/12/07/brasile-governo-lula-propone-una-tassa-sulle-grandi-aziende-tecnologiche_e45cea1e-0a01-4b38-bffe-db936d92afb0.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Secondo il Financial Times cresce l'irritazione dei vertici delle banche mondiali verso i giganti tecnologici per i rischi legati all'intelligenza artificiale.",
+          "title": "Ft, l'ira dei banchieri mondiali contro le Big Tech per i rischi dell'AI",
+          "url": "https://ansa.it/sito/notizie/economia/2026/12/07/ft-lira-dei-banchieri-mondiali-sulle-big-tech-per-i-rischi-dellia_0661847c-38d7-4a5d-95ab-e3a35f723e79.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Secondo Nbc News, un attacco informatico ha disattivato un sistema di pagamento del Dipartimento di Stato americano.",
+          "title": "Usa, attacco hacker blocca un sistema di pagamento del Dipartimento di Stato",
+          "url": "https://ansa.it/sito/notizie/topnews/2026/12/07/media-attacco-hacker-disattiva-sistema-pagamento-del-dipartimento-stato-usa_259db8a9-7b90-4956-96bf-495128b77172.html"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il direttore del Tg La7 annuncia il passaggio al gruppo Sky: «Sono felice di annunciare la mia decisione».",
+          "title": "Informazione, Enrico Mentana passa al gruppo Sky",
+          "url": "https://ansa.it/sito/notizie/topnews/2026/12/07/mentana-sono-felice-di-annunciare-la-mia-decisione-di-entrare-nel-gruppo-sky_076adaea-c2d6-4519-bd8d-0aeb9bd01860.html"
+        }
+      ],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-08T07:15:00+01:00"
+}
