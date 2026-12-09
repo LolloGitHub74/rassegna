@@ -38,6 +38,26 @@
   ],
   "threads": [
     {
+      "count": 39,
+      "created": "2026-11-09",
+      "first": "2026-11-03",
+      "id": "manovra-2027",
+      "last": "2026-12-09",
+      "status": "aperto",
+      "theme": "economia",
+      "title": "Manovra 2027"
+    },
+    {
+      "count": 23,
+      "created": "2026-11-09",
+      "first": "2026-11-04",
+      "id": "negoziati-ucraina",
+      "last": "2026-12-09",
+      "status": "aperto",
+      "theme": "esteri",
+      "title": "Ucraina, i negoziati di pace"
+    },
+    {
       "count": 12,
       "created": "2026-11-09",
       "first": "2026-11-08",
@@ -46,16 +66,6 @@
       "status": "aperto",
       "theme": "politica",
       "title": "Centrosinistra, verso un programma comune"
-    },
-    {
-      "count": 38,
-      "created": "2026-11-09",
-      "first": "2026-11-03",
-      "id": "manovra-2027",
-      "last": "2026-12-07",
-      "status": "aperto",
-      "theme": "economia",
-      "title": "Manovra 2027"
     },
     {
       "count": 13,
@@ -76,16 +86,6 @@
       "status": "aperto",
       "theme": "sicurezza",
       "title": "Attacchi informatici all'Italia"
-    },
-    {
-      "count": 21,
-      "created": "2026-11-09",
-      "first": "2026-11-04",
-      "id": "negoziati-ucraina",
-      "last": "2026-12-06",
-      "status": "aperto",
-      "theme": "esteri",
-      "title": "Ucraina, i negoziati di pace"
     },
     {
       "count": 11,

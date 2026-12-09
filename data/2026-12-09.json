@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-09",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il sottosegretario a Palazzo Chigi conferma che il decreto legge sull'invio di aiuti all'Ucraina, in scadenza a fine anno, verrà rinnovato.",
+          "thread": {
+            "added": "2026-12-09",
+            "id": "negoziati-ucraina"
+          },
+          "title": "Ucraina, Fazzolari: il decreto per gli aiuti a Kiev sarà rinnovato",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/fazzolari-il-decreto-per-linvio-degli-aiuti-allucraina-sara-rinnovato_f7c57ee1-70ff-48ca-a21f-5c131e81ee42.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Nel logo la dicitura «Berlusconi presidente» lascerebbe il posto a «Berlusconi libertà». La decisione potrebbe arrivare al Consiglio nazionale del partito.",
+          "title": "Forza Italia verso un nuovo simbolo per le elezioni: «Berlusconi libertà»",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/08/verso-il-nuovo-simbolo-di-fi-in-vista-delle-elezioni_70f6472e-08c3-4db3-8388-4e3fd7f377e4.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "FdI vuole escludere dalla sanatoria i vincoli paesaggistici e ambientali posteriori al 2003. Lega fredda; Forza Italia chiede fondi per la previdenza della difesa.",
+          "thread": {
+            "added": "2026-12-09",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, FdI insiste sul condono: stop ai vincoli successivi al 2003",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/08/fdi-insiste-sul-condono-stop-ai-vincoli-post-2003.-la-freddezza-della_5267f2e9-1661-44b8-bf53-e75bff27c9e2.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "L'ufficiale, indagato dalla procura di Pavia, aveva curato gli accertamenti sui reperti della villetta dove fu uccisa Chiara Poggi nel 2007.",
+          "title": "Garlasco, l'Arma rimuove dal Ris il tenente colonnello Marino",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/garlasco-larma-rimuove-dal-ris-il-tenente-colonnello-marino_33af4e44-5def-46e0-a4d1-c80a8218ea67.html"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Ulrich Siegmund dell'AfD è eletto presidente della Sassonia-Anhalt. Il cancelliere: rispettiamo la democrazia, ma ci aspettiamo il rispetto delle regole a Magdeburgo.",
+          "title": "Germania, l'AfD alla guida della Sassonia-Anhalt. Merz: rispetti le regole",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/merz-rispettiamo-democrazia-ci-aspettiamo-rispetto-regole-anche-a-magdeburgo_275754e5-ed7b-477e-a924-a2651e0136bb.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Peskov contro l'intenzione tedesca di fornire intelligence per attacchi in territorio russo. Mosca avverte anche Francia e Regno Unito.",
+          "thread": {
+            "added": "2026-12-09",
+            "id": "negoziati-ucraina"
+          },
+          "title": "Russia, il Cremlino: atto ostile se Berlino dà a Kiev dati per i raid",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/cremlino-atto-ostile-di-berlino-fornire-dati-a-kiev-per-raid-sulla_2f5ec65e-66bf-48d4-a856-562bcd9d18ce.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Il premier incaricato spiega che l'intesa con i partiti ultraortodossi porterà a una legge sul servizio militare che rafforza le forze armate israeliane.",
+          "title": "Israele, Eisenkot: l'accordo con gli ultraortodossi rafforzerà l'esercito",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/eisenkot-accordo-con-ultraortodossi-portera-a-una-legge-che-rafforza-lidf_86862464-fffd-476d-a6cd-e360357f8860.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "La Cina si dice a favore di un sistema di governance mondiale per la sicurezza dell'intelligenza artificiale.",
+          "title": "Pechino: sosteniamo un quadro globale per la sicurezza dell'AI",
+          "url": "https://ansa.it/sito/notizie/topnews/2026/12/08/pechino-sosteniamo-un-quadro-di-governance-globale-per-la-sicurezza-dellia_8dc83677-3788-40c6-9db0-ba4e867fbe60.html"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Dopo l'annuncio del passaggio al gruppo Sky, La7 minaccia azioni legali contro l'emittente e il giornalista, che intanto continua a condurre il telegiornale.",
+          "title": "Mentana, La7 minaccia causa a Sky. Lui in diretta: «Sono qui al tg»",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/08/la7-minaccia-causa-a-sky-e-mentana.-lui-in-diretta-sono-qui-al-tg_0f425e0d-a276-4cea-b304-687ff2c885fb.html"
+        }
+      ],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-09T07:15:00+01:00"
+}
