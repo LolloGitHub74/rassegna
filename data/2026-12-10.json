@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-10",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il tavolo dei capigruppo non trova l'accordo sull'Ucraina: alle comunicazioni di Meloni prima del Consiglio europeo ogni partito presenterà la propria risoluzione.",
+          "thread": {
+            "added": "2026-12-10",
+            "id": "centrosinistra-alleanza"
+          },
+          "title": "Centrosinistra, niente intesa su Kiev: nessuna risoluzione unitaria",
+          "update": true,
+          "url": "https://ansa.it/sito/notizie/politica/2026/12/09/manca-lintesa-su-kiev-non-ce-la-risoluzione-unitaria-del-centrosinistra_0cc89d13-1841-4693-8450-cc8552d7f63e.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "Agi",
+          "summary": "Dopo il vertice a Palazzo Chigi resta l'esclusione totale delle aree inedificabili e a rischio idrogeologico. In commissione accantonate le proposte delle opposizioni.",
+          "thread": {
+            "added": "2026-12-10",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, vertice sul condono: escluse le aree inedificabili e a rischio frane",
+          "update": true,
+          "url": "https://www.agi.it/economia/news/2026-12-09/manovra-condoni-tempi-emendamenti-governo-40365451/"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il nuovo esecutivo guidato da Gadi Eisenkot si prepara al voto di fiducia e al giuramento alla Knesset; Benjamin Netanyahu passa all'opposizione.",
+          "title": "Israele, al via il governo Eisenkot. Netanyahu diventa capo dell'opposizione",
+          "update": true,
+          "url": "https://ansa.it/sito/notizie/mondo/2026/12/09/-al-via-il-governo-eisenkot-netanyahu-capo-dellopposizione-_da09447c-1bd3-42aa-974e-07f1f45e1941.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "L'assistente personale di Meta, gratuito e riservato agli over 18, arriva in Italia e nel resto dell'Ue dopo il lancio negli Stati Uniti.",
+          "title": "Arriva in Italia Meta Muse, l'agente AI per la vita quotidiana",
+          "url": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/08/arriva-in-italia-meta-muse-agente-ia-per-la-vita-quotidiana-solo-per_fe04ce0f-e543-4667-be8a-39868d23f7c5.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "L'autorità britannica per la concorrenza sospetta che Meta favorisca il proprio agente Muse rispetto ai concorrenti su WhatsApp. L'azienda nega irregolarità.",
+          "title": "Regno Unito, l'Antitrust indaga su Meta per l'agente AI su WhatsApp",
+          "url": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/09/violazione-della-concorrenza-sullia-autorithy-gran-bretagna-indaga-su-meta_d5403f64-5459-456c-91e8-09db6980d4af.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Uno studio su 80mila persone indica che i chatbot più avanzati convincono più di un essere umano e generano disagio da separazione negli utenti abituali.",
+          "title": "Chatbot più persuasivi delle persone, e creano dipendenza",
+          "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/09/ansa-le-ia-in-chat-piu-persuasive-degli-uomini-e-continuano-a-generare-dipendenza_a1db9a15-2808-4964-81c5-d07f08fd62c7.html"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il teologo ed esperto di etica dell'intelligenza artificiale chiede di rendere riconoscibili i contenuti generati dall'AI, soprattutto in campagna elettorale.",
+          "title": "Benanti: rendere obbligatoria l'etichetta sui contenuti creati dall'AI",
+          "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/09/benanti-rendere-obbligatorio-riconoscimento-dei-contenuti-generati-dallia_cc4b2423-6c77-46a6-abd0-c54e60ece538.html"
+        }
+      ],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-10T07:15:00+01:00"
+}

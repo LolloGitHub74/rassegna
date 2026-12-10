@@ -38,14 +38,24 @@
   ],
   "threads": [
     {
-      "count": 39,
+      "count": 40,
       "created": "2026-11-09",
       "first": "2026-11-03",
       "id": "manovra-2027",
-      "last": "2026-12-09",
+      "last": "2026-12-10",
       "status": "aperto",
       "theme": "economia",
       "title": "Manovra 2027"
+    },
+    {
+      "count": 13,
+      "created": "2026-11-09",
+      "first": "2026-11-08",
+      "id": "centrosinistra-alleanza",
+      "last": "2026-12-10",
+      "status": "aperto",
+      "theme": "politica",
+      "title": "Centrosinistra, verso un programma comune"
     },
     {
       "count": 23,
@@ -56,16 +66,6 @@
       "status": "aperto",
       "theme": "esteri",
       "title": "Ucraina, i negoziati di pace"
-    },
-    {
-      "count": 12,
-      "created": "2026-11-09",
-      "first": "2026-11-08",
-      "id": "centrosinistra-alleanza",
-      "last": "2026-12-08",
-      "status": "aperto",
-      "theme": "politica",
-      "title": "Centrosinistra, verso un programma comune"
     },
     {
       "count": 13,
@@ -168,16 +168,6 @@
       "title": "La quotazione in Borsa di Anthropic"
     },
     {
-      "count": 4,
-      "created": "2026-11-09",
-      "first": "2026-11-07",
-      "id": "nomina-anac",
-      "last": "2026-11-19",
-      "status": "aperto",
-      "theme": "politica",
-      "title": "La nomina all'Anac"
-    },
-    {
       "count": 6,
       "created": "2026-11-15",
       "first": "2026-11-15",
@@ -186,6 +176,16 @@
       "status": "chiuso",
       "theme": "ambiente",
       "title": "Cop31, la conferenza sul clima di Antalya"
+    },
+    {
+      "count": 4,
+      "created": "2026-11-09",
+      "first": "2026-11-07",
+      "id": "nomina-anac",
+      "last": "2026-11-19",
+      "status": "chiuso",
+      "theme": "politica",
+      "title": "La nomina all'Anac"
     },
     {
       "count": 7,
