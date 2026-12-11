@@ -38,6 +38,16 @@
   ],
   "threads": [
     {
+      "count": 6,
+      "created": "2026-11-09",
+      "first": "2026-11-03",
+      "id": "bolla-ai",
+      "last": "2026-12-11",
+      "status": "aperto",
+      "theme": "tech",
+      "title": "AI e Borsa, il crollo dei titoli"
+    },
+    {
       "count": 40,
       "created": "2026-11-09",
       "first": "2026-11-03",
@@ -96,16 +106,6 @@
       "status": "aperto",
       "theme": "economia",
       "title": "Caro vita e bollette"
-    },
-    {
-      "count": 5,
-      "created": "2026-11-09",
-      "first": "2026-11-03",
-      "id": "bolla-ai",
-      "last": "2026-12-05",
-      "status": "aperto",
-      "theme": "tech",
-      "title": "AI e Borsa, il crollo dei titoli"
     },
     {
       "count": 10,

@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-11",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "Agi",
+          "summary": "In vista del Consiglio europeo del 17 e 18 dicembre la premier chiede di ripristinare i fondi di coesione e un mandato a trattare per difendere l'interesse nazionale.",
+          "title": "Meloni alle Camere: «La proposta sul bilancio Ue è irricevibile»",
+          "url": "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Dopo le comunicazioni della premier, duro confronto con i Cinque Stelle su mafia e appalti. La Camera approva la risoluzione di maggioranza con 188 sì e 133 no.",
+          "title": "Meloni-M5s, scontro in Aula su Colosimo e Scarpinato",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/09/meloni-alla-camera-per-le-comunicazioni-in-vista-del-consiglio-ue_c4f53b19-972b-4d18-b3c6-c647e6e36c63.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Firmato l'accordo «Bridge to AI» per aiutare le Pmi a capire dove l'intelligenza artificiale serve davvero e come adottarla. Vale fino al 2028.",
+          "title": "Confindustria e AI4I, un piano per portare l'AI nelle piccole imprese",
+          "url": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/10/piano-di-confindustria-e-ai4i-per-portare-lintelligenza-artificiale-nelle-imprese_784f111e-01b4-41dc-8943-195518671c3f.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "Euronews",
+          "summary": "L'uomo, condannato per la strage di Sinnai e poi assolto in revisione, chiede il risarcimento per il più lungo errore giudiziario italiano. L'udienza a Roma il 10 dicembre.",
+          "title": "Zuncheddu chiede allo Stato 16,5 milioni per quasi 33 anni in cella da innocente",
+          "url": "https://it.euronews.com/2026/12/05/italia-incarcerato-ingiustamente-per-oltre-30-anni-chiede-un-maxi-risarcimento-di-16-milio"
+        },
+        {
+          "source": "ANSA",
+          "summary": "I giudici respingono la liberazione di cinque dei sei accusati di aver aiutato l'ex brigatista a evadere dai domiciliari a Buenos Aires: indagini in corso e rischio di fuga.",
+          "title": "Fuga di Bertulazzi, l'Argentina nega di nuovo la scarcerazione a cinque detenuti",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/10/negata-scarcerazione-in-argentina-a-5-detenuti-per-la-fuga-di-bertulazzi_645b31d7-b2ca-4e38-8f75-5f715306218f.html"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Le piazze europee confermano il ribasso trascinate dai tecnologici, in attesa dei dati sull'inflazione Usa e dopo il rialzo dei tassi della Fed.",
+          "thread": {
+            "added": "2026-12-11",
+            "id": "bolla-ai"
+          },
+          "title": "Borse europee in calo, pesano ancora i titoli tecnologici",
+          "url": "https://ansa.it/sito/notizie/topnews/2026/12/10/borsa-leuropa-conferma-il-calo-con-i-tecnologici-lente-su-inflazione-usa_da0fbb39-dc29-4ac1-b4e6-00bc93be094c.html"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Alla presentazione del libro Photoansa 2026 il fisico Giorgio Parisi richiama i governi: sul cambiamento climatico la risposta è ancora troppo lenta.",
+          "title": "Clima, il Nobel Parisi: i governi agiscono troppo lentamente",
+          "url": "https://ansa.it/sito/notizie/speciali/photoansa_2026/2026/12/10/a-roma-la-presentazione-di-photoansa-2026.-parisi-sul-cambiamento-climatico-i-governi-stanno_84c3cd5a-5294-4f1d-ab09-4e6ed0ea4e61.html"
+        }
+      ],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-11T07:15:00+01:00"
+}
