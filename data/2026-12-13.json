@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-13",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il confronto tra i capigruppo si blocca sul nodo dell'Ucraina, dopo le parole di Conte sullo stop alle armi a Kiev. Per il Pd senza un'intesa non si può proseguire.",
+          "thread": {
+            "added": "2026-12-13",
+            "id": "centrosinistra-alleanza"
+          },
+          "title": "Centrosinistra, si ferma il tavolo sul programma. Pd: impossibile andare avanti",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/si-ferma-tavolo-del-centrosinistra-su-nodo-kiev.-pd-impossibile-andare-avanti_4d19fce9-a3f5-4ae1-be61-571d67151e4f.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Piazza Affari si avvia a chiudere l'anno in positivo, ma lontana dal +31,5% del 2025. Wall Street è quasi ferma, con l'S&P 500 al +3,2%.",
+          "title": "Borse, il 2026 si chiude tra le turbolenze. Milano in rialzo del 9,5%",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/12/le-borse-si-avviano-a-chiudere-lanno-fra-le-turbolenze-a-milano-il-segno-e-positivo_080da735-3b16-4012-bcbe-73db76cf663f.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Alla manifestazione nazionale dell'Usb un gruppo si stacca dal corteo e lancia oggetti e fumogeni vicino alla stazione Termini. La polizia carica, poi la situazione si calma.",
+          "thread": {
+            "added": "2026-12-13",
+            "id": "caro-vita-bollette"
+          },
+          "title": "Roma, tensioni al corteo dei sindacati di base contro il carovita",
+          "url": "https://ansa.it/sito/notizie/cronaca/2026/12/12/momenti-di-tensione-tra-agenti-e-manifestanti-a-roma_7a64966f-d0b1-48a5-8d00-5ba6cd50b816.html"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il Senato americano approva la legge che finanzia gran parte delle agenzie federali fino al 19 marzo ed evita la chiusura del governo. Ora la firma di Trump.",
+          "title": "Usa, il Congresso approva i fondi ed evita lo shutdown",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_68aa9c7a-29bf-4652-843a-e96e0327de02.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Rientrato in Spagna dopo nove anni di esilio, il leader indipendentista catalano rilancia le sue rivendicazioni per la Catalogna.",
+          "title": "Spagna, Puigdemont torna dopo nove anni di esilio",
+          "url": "https://ansa.it/sito/notizie/topnews/2026/12/12/il-leader-catalano-puigdemont-il-paese-deve-garantire-il-proprio-futuro_76612286-865e-492b-96d8-88252d19db1f.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Sempre più italiani usano piattaforme e funzioni di intelligenza artificiale per scegliere i regali delle feste, con una spesa media tra 200 e 300 euro.",
+          "title": "Regali di Natale, budget di 200-300 euro e la scelta passa per l'AI",
+          "url": "https://ansa.it/sito/notizie/economia/2026/12/12/per-i-regali-di-natale-200-300-euro-ora-si-scelgono-con-lia_c17455b4-e73a-463b-ae8b-502d8d9eb7d1.html"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il negoziato di Bruxelles sul sistema europeo di scambio delle quote di CO2 si chiude senza intesa. Confindustria: bene l'Italia, ma l'Ets va rivisto in profondità.",
+          "title": "Emissioni, niente accordo Ue sull'Ets. Orsini: il meccanismo va rivisto",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/orsini-sugli-ets-bene-litalia-il-meccanismo-va-rivisto-in-profondita_76408291-e3aa-478e-a290-f76c9015bcfe.html"
+        }
+      ],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Leone XIV invita i sacerdoti a condividere i pesi con i laici e a includerli di più nella vita della Chiesa, in un Paese che invecchia.",
+          "title": "Il Papa al clero italiano: anche in Italia il tramonto del cristianesimo",
+          "url": "https://www.ansa.it/vaticano/notizie/2026/12/12/il-papa-al-clero-italiano-condividere-i-pesi-con-i-laici_ee161e2e-f8d6-496c-b9c3-7c19b988528e.html"
+        }
+      ],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-13T07:15:00+01:00"
+}
