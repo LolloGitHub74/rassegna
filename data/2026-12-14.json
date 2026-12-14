@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-14",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Dopo lo stop del tavolo sul programma per le divisioni sull'Ucraina, i leader di Pd e M5S si vedono per chiarirsi su programma e prospettive dell'alleanza.",
+          "thread": {
+            "added": "2026-12-14",
+            "id": "centrosinistra-alleanza"
+          },
+          "title": "Campo largo, dopo la rottura su Kiev vertice tra Conte e Schlein",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/13/tensione-nel-campo-largo-domani-incontro-tra-conte-e-schlein_aa6598cb-260b-48ef-b5cc-66d4b84166e3.html"
+        },
+        {
+          "source": "Gazzetta di Reggio",
+          "summary": "Salita a sorpresa sul palco del Circo Massimo, la premier rivendica di aver ospitato anche leader dell'opposizione alla festa di Fratelli d'Italia.",
+          "title": "Meloni chiude Atreju: «Identità forti non temono il confronto»",
+          "url": "https://www.gazzettadireggio.com/2026/12/13/meloni-chiude-atreju-identita-forti-non-temono-confronto-quello-che-siamo-e-unico/"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "L'intesa apre la strada all'emendamento dei relatori, con il via libera del ministro Giuli. Il M5S annuncia battaglia in Aula. Martedì riprende la commissione Bilancio.",
+          "thread": {
+            "added": "2026-12-14",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, si sblocca l'accordo sul condono: 12 mesi alle soprintendenze",
+          "url": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/13/accordo-raggiunto-sul-condono-ce-il-parere-favorevole-di-giuli-_417e2905-5d89-4693-9050-dfbe55cd88be.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Secondo quanto emerso, la procura di Roma indaga John, Lapo e Ginevra Elkann per la presunta esportazione illecita di opere della collezione di Gianni Agnelli.",
+          "title": "Eredità Agnelli, i fratelli Elkann indagati per i quadri",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/i-fratelli-elkann-indagati-per-i-quadri-delleredita_53a42b8c-8673-4d1c-bd25-c410cba5a5c0.html"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il presidente americano esclude per ora un'azione militare contro l'isola, ma descrive Cuba come un Paese in una situazione disperata.",
+          "title": "Trump su Cuba: «Un attacco? Non ci stiamo ancora pensando»",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/trump-attacco-a-cuba-non-ci-stiamo-ancora-pensando_07637ed0-d3be-4ed1-91c6-f17b0ec4b3d6.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-14T07:15:00+01:00"
+}
