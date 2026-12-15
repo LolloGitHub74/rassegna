@@ -38,6 +38,36 @@
   ],
   "threads": [
     {
+      "count": 24,
+      "created": "2026-11-09",
+      "first": "2026-11-04",
+      "id": "negoziati-ucraina",
+      "last": "2026-12-15",
+      "status": "aperto",
+      "theme": "esteri",
+      "title": "Ucraina, i negoziati di pace"
+    },
+    {
+      "count": 16,
+      "created": "2026-11-09",
+      "first": "2026-11-08",
+      "id": "centrosinistra-alleanza",
+      "last": "2026-12-15",
+      "status": "aperto",
+      "theme": "politica",
+      "title": "Centrosinistra, verso un programma comune"
+    },
+    {
+      "count": 13,
+      "created": "2026-11-09",
+      "first": "2026-11-03",
+      "id": "caro-vita-bollette",
+      "last": "2026-12-15",
+      "status": "aperto",
+      "theme": "economia",
+      "title": "Caro vita e bollette"
+    },
+    {
       "count": 44,
       "created": "2026-11-09",
       "first": "2026-11-03",
@@ -48,26 +78,6 @@
       "title": "Manovra 2027"
     },
     {
-      "count": 15,
-      "created": "2026-11-09",
-      "first": "2026-11-08",
-      "id": "centrosinistra-alleanza",
-      "last": "2026-12-14",
-      "status": "aperto",
-      "theme": "politica",
-      "title": "Centrosinistra, verso un programma comune"
-    },
-    {
-      "count": 12,
-      "created": "2026-11-09",
-      "first": "2026-11-03",
-      "id": "caro-vita-bollette",
-      "last": "2026-12-13",
-      "status": "aperto",
-      "theme": "economia",
-      "title": "Caro vita e bollette"
-    },
-    {
       "count": 6,
       "created": "2026-11-09",
       "first": "2026-11-03",
@@ -76,16 +86,6 @@
       "status": "aperto",
       "theme": "tech",
       "title": "AI e Borsa, il crollo dei titoli"
-    },
-    {
-      "count": 23,
-      "created": "2026-11-09",
-      "first": "2026-11-04",
-      "id": "negoziati-ucraina",
-      "last": "2026-12-09",
-      "status": "aperto",
-      "theme": "esteri",
-      "title": "Ucraina, i negoziati di pace"
     },
     {
       "count": 13,

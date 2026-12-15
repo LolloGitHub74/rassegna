@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-15",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "Quotidiano Nazionale",
+          "summary": "Il faccia a faccia si chiude senza accordo sull'Ucraina ma senza rottura. Schlein: volontà di andare avanti insieme. Conte vorrebbe lasciare la scelta alle primarie.",
+          "thread": {
+            "added": "2026-12-15",
+            "id": "centrosinistra-alleanza"
+          },
+          "title": "Campo largo, quattro ore di vertice Schlein-Conte: nessuna intesa su Kiev",
+          "update": true,
+          "url": "https://www.quotidiano.net/politica/faccia-a-faccia-negli-uffici-di-conte-schlein-lavoriamo-per-lunita-e1fqeaxp"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il prezzo del metano ad Amsterdam cala del 6% e scende sotto la soglia dei 70 euro per la prima volta da settembre.",
+          "thread": {
+            "added": "2026-12-15",
+            "id": "caro-vita-bollette"
+          },
+          "title": "Il gas scende sotto i 70 euro al megawattora",
+          "url": "https://ansa.it/sito/notizie/topnews/2026/12/14/il-gas-scivola-6-sotto-i-70-euro-al-megawattora_26c6b01c-d2b2-443d-af80-d84d36a36292.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Misura cautelare per l'ex esponente dei Nar, già coinvolto nell'inchiesta Mondo di Mezzo: è accusato di estorsioni con metodo mafioso.",
+          "title": "Roma, misura cautelare per Massimo Carminati: estorsioni di stampo mafioso",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/estorsioni-di-stampo-mafioso-misura-cautelare-per-carminati_270b8c88-91ef-4942-9883-42dd63f59f1d.html"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il nuovo governo approva un'indagine ufficiale sugli errori che hanno permesso l'attacco di Hamas del 7 ottobre 2023. Netanyahu, ora all'opposizione, protesta.",
+          "title": "Israele, Eisenkot avvia l'inchiesta sul 7 ottobre. Ira di Netanyahu",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/14/il-governo-eisenkot-approva-la-commissione-dinchiesta-sul-7-ottobre_97a6b38d-4f3e-4197-93e6-a62a714baacc.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Secondo l'Alto commissario Onu per i diritti umani Volker Türk, nei sei mesi fino al 30 novembre le vittime civili sono aumentate del 76% rispetto all'anno precedente.",
+          "thread": {
+            "added": "2026-12-15",
+            "id": "negoziati-ucraina"
+          },
+          "title": "Onu, in Ucraina il 76% di civili uccisi e feriti in più negli ultimi sei mesi",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/onu-in-ucraina-il-76-in-piu-di-civili-uccisi-negli-ultimi-6-mesi_251d87e6-3637-47cb-a05a-1f8acd0e7b17.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Una forte scossa colpisce all'alba la provincia del Gansu, nel nord-ovest del Paese: almeno 62 morti, oltre cento feriti e migliaia di case danneggiate.",
+          "title": "Cina, terremoto nel Gansu: decine di morti",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/14/terremoto-in-cina-di-magnitudo-58.-almeno-61-i-morti_6f0a98f0-dabd-4824-ba99-75f6c002abf6.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il collegamento italiano con il laboratorio di fisica di Ginevra raggiunge 1,6 terabit al secondo ed è il più veloce al mondo.",
+          "title": "Ricerca, è italiana la connessione con il Cern più veloce al mondo",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/e-italiana-la-connessione-con-il-cern-piu-veloce-al-mondo_82c9f724-da35-4c3a-abbb-b9f55dd55c5b.html"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Oggi a Strasburgo il voto sulla posizione negoziale sulle emissioni delle auto: l'Aula si prepara a formalizzare la marcia indietro sul divieto dal 2035.",
+          "title": "Auto, l'Europarlamento verso il dietrofront sullo stop ai motori dal 2035",
+          "url": "https://ansa.it/canale_motori/notizie/mondo_motori/2026/12/14/il-pe-il-15-dicembre-al-voto-su-emissioni-auto-verso-dietrofront-su-stretta-dal-2035_4f892e03-5b00-494d-8236-46e18d3ed654.html"
+        }
+      ],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "La classifica annuale del Sole 24 Ore sulle province italiane mette Lecco al primo posto e Reggio Calabria all'ultimo.",
+          "title": "Qualità della vita 2026, Lecco prima e Reggio Calabria ultima",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/qualita-della-vita-2026-del-sole-24-ore-prima-lecco-e-ultima_4e547f29-2977-449a-833b-866e8e5f4d69.html"
+        }
+      ],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-15T07:15:00+01:00"
+}
