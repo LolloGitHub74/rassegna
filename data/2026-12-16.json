@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-16",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "La capogruppo di FdI Ylenja Lucaselli indica la tabella di marcia: voto in commissione Bilancio entro sabato e approdo del testo in Aula alla Camera domenica.",
+          "thread": {
+            "added": "2026-12-16",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, la maggioranza punta al voto in commissione sabato e in Aula domenica",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/maggioranza-punta-a-chiudere-sabato-in-commissione-domenica-manovra-in-aula_9bf27fb1-6389-4624-8bac-2da6df39c9b1.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Con un emendamento del governo arriva l'uscita anticipata a 64 anni, in via sperimentale per il 2027: servono 39 anni di contributi per gli uomini e 38 per le donne.",
+          "thread": {
+            "added": "2026-12-16",
+            "id": "manovra-2027"
+          },
+          "title": "Pensioni, Quota 64 entra in manovra: si parte da maggio 2027",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/quota-64-in-manovra-con-emendamento-governo-al-via-da-maggio-2027_59d4f4c7-10cf-4cf5-b3c8-3b15585f23f2.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Il pacchetto tocca banche, Tfr e iperammortamento. Viene soppresso l'articolo che prevedeva 3 punti di Ires in più per banche e assicurazioni nel 2027 e 2028.",
+          "thread": {
+            "added": "2026-12-16",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, sette emendamenti del governo: salta l'addizionale Ires per le banche",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/15/manovra-pacchetto-di-7-emendamenti-del-governo-da-norme-sulle-banche-al-tfr_080a3cc2-3e13-4e87-807b-033aac532b16.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "A Ramallah l'Alta rappresentante Ue lega i futuri aiuti all'Autorità nazionale palestinese ai progressi su riforme ed elezioni, e si rammarica per il rinvio del voto.",
+          "title": "Palestina, Kallas: riforme ed elezioni peseranno sugli aiuti Ue all'Anp",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/kallas-elezioni-e-riforme-peseranno-sui-futuri-aiuti-ue-allanp_4f2c4f80-1b85-4be8-a4a5-bfaed96f984d.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Con 363 sì l'Eurocamera abbassa l'obiettivo di taglio della CO2 dal 100% al 95% e apre ai motori termici con carburanti rinnovabili. Ora il negoziato con gli Stati.",
+          "title": "Auto, il Parlamento europeo allenta la stretta sulle emissioni dal 2035",
+          "update": true,
+          "url": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/15/automotive-il-parlamento-europeo-allenta-la-stretta-sulle-emissioni-_17988177-94f8-4e49-b39a-8601060ef008.html"
+        }
+      ],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-16T07:15:00+01:00"
+}

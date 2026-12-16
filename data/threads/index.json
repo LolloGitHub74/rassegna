@@ -38,6 +38,16 @@
   ],
   "threads": [
     {
+      "count": 47,
+      "created": "2026-11-09",
+      "first": "2026-11-03",
+      "id": "manovra-2027",
+      "last": "2026-12-16",
+      "status": "aperto",
+      "theme": "economia",
+      "title": "Manovra 2027"
+    },
+    {
       "count": 24,
       "created": "2026-11-09",
       "first": "2026-11-04",
@@ -66,16 +76,6 @@
       "status": "aperto",
       "theme": "economia",
       "title": "Caro vita e bollette"
-    },
-    {
-      "count": 44,
-      "created": "2026-11-09",
-      "first": "2026-11-03",
-      "id": "manovra-2027",
-      "last": "2026-12-14",
-      "status": "aperto",
-      "theme": "economia",
-      "title": "Manovra 2027"
     },
     {
       "count": 6,
