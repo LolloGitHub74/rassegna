@@ -38,7 +38,7 @@
       "id": "ex-ilva",
       "related": [],
       "status": "aperto",
-      "summary": "A Taranto sono stati spenti tutti gli impianti dell'area a caldo dopo circa 60 anni, con la cassa integrazione chiesta per circa 8.600 lavoratori. La gara per la vendita si è chiusa con due offerte, dell'indiana Jindal e dell'italiana Arvedi (condizionata). A fine novembre Jindal ha rilanciato a gara chiusa, con 7,5 miliardi di investimenti: ora decidono i commissari.",
+      "summary": "A Taranto sono stati spenti tutti gli impianti dell'area a caldo dopo circa 60 anni, con la cassa integrazione chiesta per circa 8.600 lavoratori. La gara per la vendita si è chiusa con due offerte, dell'indiana Jindal e dell'italiana Arvedi (condizionata). A fine novembre Jindal ha rilanciato a gara chiusa, con 7,5 miliardi di investimenti: ora decidono i commissari. Il 16 dicembre i commissari scelgono Arvedi e chiedono una trattativa in esclusiva: il governo è d'accordo.",
       "theme": "economia",
       "title": "Ex Ilva"
     },
@@ -83,7 +83,7 @@
         "caso-nvidia-huang"
       ],
       "status": "aperto",
-      "summary": "I titoli legati all'intelligenza artificiale sono crollati in tutto il mondo dopo le elezioni Usa, per il timore che rallentino gli investimenti nei data center. Le conseguenze arrivano alle aziende: OpenAI ha ridotto il suo round di finanziamento e la valutazione.",
+      "summary": "I titoli legati all'intelligenza artificiale sono crollati in tutto il mondo dopo le elezioni Usa, per il timore che rallentino gli investimenti nei data center. Le conseguenze arrivano alle aziende: OpenAI ha ridotto il suo round di finanziamento e la valutazione. A metà dicembre Nvidia vale la metà rispetto al record di ottobre.",
       "theme": "tech",
       "title": "AI e Borsa, il crollo dei titoli"
     },
@@ -93,7 +93,7 @@
       "related": [
         "bolla-ai"
       ],
-      "status": "aperto",
+      "status": "chiuso",
       "summary": "Anthropic è entrata in Borsa dopo un prospetto con ricavi trimestrali di circa 17 miliardi di dollari. Nonostante il crollo dei titoli AI di inizio novembre, le azioni sono state prezzate a 83 dollari, sopra le attese, con una raccolta record di 81 miliardi. Il 19 novembre, primo giorno al Nasdaq, hanno chiuso in rialzo del 17%; pochi giorni dopo sono scese sotto il prezzo di collocamento.",
       "theme": "tech",
       "title": "La quotazione in Borsa di Anthropic"
@@ -123,7 +123,7 @@
         "manovra-2027"
       ],
       "status": "aperto",
-      "summary": "A ottobre la bolletta del gas è salita del 9,1%, un record secondo i consumatori, e contro il carovita ci sono stati cortei in varie città. Dopo due rinvii, il 9 novembre il governo ha approvato il decreto Bollette con un tetto al prezzo del gas per l'elettricità. A novembre l'inflazione è rimasta al 5,5%; a dicembre il gas scende e Meloni annuncia un nuovo intervento da 2,5 miliardi.",
+      "summary": "A ottobre la bolletta del gas è salita del 9,1%, un record secondo i consumatori, e contro il carovita ci sono stati cortei in varie città. Dopo due rinvii, il 9 novembre il governo ha approvato il decreto Bollette con un tetto al prezzo del gas per l'elettricità. A novembre l'inflazione è al 5,4%, sotto la stima iniziale; a dicembre il gas scende e Meloni annuncia un nuovo intervento da 2,5 miliardi.",
       "theme": "economia",
       "title": "Caro vita e bollette"
     },

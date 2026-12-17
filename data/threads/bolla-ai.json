@@ -55,6 +55,15 @@
       "summary": "Le piazze europee confermano il ribasso trascinate dai tecnologici, in attesa dei dati sull'inflazione Usa e dopo il rialzo dei tassi della Fed.",
       "title": "Borse europee in calo, pesano ancora i titoli tecnologici",
       "url": "https://ansa.it/sito/notizie/topnews/2026/12/10/borsa-leuropa-conferma-il-calo-con-i-tecnologici-lente-su-inflazione-usa_da0fbb39-dc29-4ac1-b4e6-00bc93be094c.html"
+    },
+    {
+      "added": "2026-12-17",
+      "date": "2026-12-17",
+      "section": "Tecnologia e AI",
+      "source": "AGI",
+      "summary": "Il titolo ha chiuso a 119,22 dollari, oltre il 50% sotto il record del 6 ottobre. Pesano i dubbi sui ritorni degli investimenti in AI, le vendite in Cina e il caso Huang.",
+      "title": "Nvidia, in 49 sedute bruciati 2.900 miliardi di valore",
+      "url": "https://www.agi.it/economia/news/2026-12-16/nvidia-crollo-borsa-valore-40443290/"
     }
   ],
   "related": [
@@ -72,7 +81,7 @@
     }
   ],
   "status": "aperto",
-  "summary": "I titoli legati all'intelligenza artificiale sono crollati in tutto il mondo dopo le elezioni Usa, per il timore che rallentino gli investimenti nei data center. Le conseguenze arrivano alle aziende: OpenAI ha ridotto il suo round di finanziamento e la valutazione.",
+  "summary": "I titoli legati all'intelligenza artificiale sono crollati in tutto il mondo dopo le elezioni Usa, per il timore che rallentino gli investimenti nei data center. Le conseguenze arrivano alle aziende: OpenAI ha ridotto il suo round di finanziamento e la valutazione. A metà dicembre Nvidia vale la metà rispetto al record di ottobre.",
   "theme": "tech",
   "title": "AI e Borsa, il crollo dei titoli"
 }

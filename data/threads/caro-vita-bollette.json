@@ -118,6 +118,15 @@
       "summary": "Il prezzo del metano ad Amsterdam cala del 6% e scende sotto la soglia dei 70 euro per la prima volta da settembre.",
       "title": "Il gas scende sotto i 70 euro al megawattora",
       "url": "https://ansa.it/sito/notizie/topnews/2026/12/14/il-gas-scivola-6-sotto-i-70-euro-al-megawattora_26c6b01c-d2b2-443d-af80-d84d36a36292.html"
+    },
+    {
+      "added": "2026-12-17",
+      "date": "2026-12-17",
+      "section": "Economia e lavoro",
+      "source": "ANSA",
+      "summary": "Il dato definitivo è sotto la stima preliminare del 5,5%: prezzi in calo dello 0,4% sul mese. L'inflazione di fondo scende all'1,7%, ma pesano ancora i prezzi dell'energia.",
+      "title": "Inflazione, Istat rivede al ribasso novembre: +5,4% su anno",
+      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/istat-inflazione-novembre-a-54-stime-riviste-al-ribasso_d0f4a934-60a7-4ec6-8ac4-7151ef90ec5c.html"
     }
   ],
   "related": [
@@ -127,7 +136,7 @@
     }
   ],
   "status": "aperto",
-  "summary": "A ottobre la bolletta del gas è salita del 9,1%, un record secondo i consumatori, e contro il carovita ci sono stati cortei in varie città. Dopo due rinvii, il 9 novembre il governo ha approvato il decreto Bollette con un tetto al prezzo del gas per l'elettricità. A novembre l'inflazione è rimasta al 5,5%; a dicembre il gas scende e Meloni annuncia un nuovo intervento da 2,5 miliardi.",
+  "summary": "A ottobre la bolletta del gas è salita del 9,1%, un record secondo i consumatori, e contro il carovita ci sono stati cortei in varie città. Dopo due rinvii, il 9 novembre il governo ha approvato il decreto Bollette con un tetto al prezzo del gas per l'elettricità. A novembre l'inflazione è al 5,4%, sotto la stima iniziale; a dicembre il gas scende e Meloni annuncia un nuovo intervento da 2,5 miliardi.",
   "theme": "economia",
   "title": "Caro vita e bollette"
 }

@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-17",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Via libera con 146 sì e 52 astenuti, nessun contrario. Il decreto prevede un miliardo in dieci anni e il presidente della Campania come commissario: ora passa al Senato.",
+          "title": "Campi Flegrei, ok della Camera al decreto: un commissario fino al 2036",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/16/via-libera-della-camera-al-decreto-campi-flegrei-146-si_9cb379ab-65ea-4064-98e3-862719483acf.html"
+        },
+        {
+          "source": "Sky TG24",
+          "summary": "Oltre 60 sigle chiedono al Capo dello Stato di difendere il Servizio sanitario: i 2,4 miliardi in più non bastano e le richieste sul personale restano inascoltate.",
+          "thread": {
+            "added": "2026-12-17",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, i sindacati della sanità scrivono a Mattarella",
+          "url": "https://tg24.sky.it/economia/2026/12/16/manovra-sanita"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "Sky TG24",
+          "summary": "Urso: i commissari preferiscono l'offerta di Arvedi a quella di Jindal, con 2,8 miliardi per un'acciaieria elettrica a Taranto. Oggi i sindacati a Palazzo Chigi.",
+          "thread": {
+            "added": "2026-12-17",
+            "id": "ex-ilva"
+          },
+          "title": "Ex Ilva, trattativa in esclusiva con Arvedi",
+          "url": "https://tg24.sky.it/economia/2026/12/16/ex-ilva-arvedi-urso"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Il dato definitivo è sotto la stima preliminare del 5,5%: prezzi in calo dello 0,4% sul mese. L'inflazione di fondo scende all'1,7%, ma pesano ancora i prezzi dell'energia.",
+          "thread": {
+            "added": "2026-12-17",
+            "id": "caro-vita-bollette"
+          },
+          "title": "Inflazione, Istat rivede al ribasso novembre: +5,4% su anno",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/istat-inflazione-novembre-a-54-stime-riviste-al-ribasso_d0f4a934-60a7-4ec6-8ac4-7151ef90ec5c.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Fiducia confermata con 106 sì e 62 no. Tra le misure: presunta, fino a prova contraria, la capacità di intendere dei minori sopra i 14 anni e sanzioni per i genitori.",
+          "title": "Decreto sicurezza e minori, ok definitivo del Senato: è legge",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/16/laula-del-senato-conferma-la-fiducia-sul-dl-sicurezza-con-106-si-ora_afff3acb-fa5b-4f91-801d-acf6b0c0e9f0.html"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "I 27 chiedono di ridurre in modo sostanziale i viaggi non essenziali dei russi e di vietare l'ingresso ai combattenti. L'Italia frena sul blocco totale dei visti.",
+          "title": "Vertice Ue, stretta sui visti ai russi e stop agli ex combattenti",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/vertice-ue-stretta-sui-visti-ai-russi-e-stop-allingresso-dei-combattenti_3b803e4b-49f9-47e0-b88b-9512aaae0b63.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Firma a Bruxelles con Modi: dazi eliminati o ridotti su circa il 96,6% dell'export Ue di beni. Mancano i sì dell'Europarlamento e di Nuova Delhi.",
+          "title": "Commercio, Ue e India firmano l'accordo di libero scambio",
+          "url": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/16/-ue-e-india-firmano-laccordo-di-libero-scambio-_5c6f7a96-248b-47b4-93c3-8ef4e19c1033.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "Il Post",
+          "summary": "Rhode Island, Nuovo Messico, Kentucky e New Hampshire chiedono di fermare l'addestramento dei nuovi modelli di OpenAI, Anthropic, Google, Meta e laboratori cinesi.",
+          "title": "AI, quattro Stati Usa fanno causa alle aziende per la sicurezza",
+          "url": "https://www.ilpost.it/2026/12/16/stati-uniti-causa-aziende-tecnologiche-intelligenza-artificiale/"
+        },
+        {
+          "source": "AGI",
+          "summary": "Il titolo ha chiuso a 119,22 dollari, oltre il 50% sotto il record del 6 ottobre. Pesano i dubbi sui ritorni degli investimenti in AI, le vendite in Cina e il caso Huang.",
+          "thread": {
+            "added": "2026-12-17",
+            "id": "bolla-ai"
+          },
+          "title": "Nvidia, in 49 sedute bruciati 2.900 miliardi di valore",
+          "url": "https://www.agi.it/economia/news/2026-12-16/nvidia-crollo-borsa-valore-40443290/"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-17T07:15:00+01:00"
+}
