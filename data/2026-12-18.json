@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-18",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Chiusa la trattativa con Bruxelles sugli ultimi due nodi: la previdenza integrativa per le forze dell'ordine e le concessioni idroelettriche.",
+          "thread": {
+            "added": "2026-12-18",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, intesa con l'Ue su forze dell'ordine e idroelettrico",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/17/manovra-forze-dellordine-e-idroelettrico-raggiunta-lintesa-con-lue_651dc4cd-e32a-41f9-9bdf-da18c9c0b88a.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Tavolo con i sindacati a Palazzo Chigi: il governo conferma l'esclusiva con Arvedi e punta al closing in 5-6 mesi. Il piano per Taranto in un prossimo Cdm.",
+          "thread": {
+            "added": "2026-12-18",
+            "id": "ex-ilva"
+          },
+          "title": "Ex Ilva, il governo punta a chiudere la vendita ad Arvedi entro luglio",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/p.chigi-obiettivo-closing-con-arvedi-per-lex-ilva-entro-luglio_37b0e8fc-d214-4c91-948a-e8671d0e95eb.html"
+        },
+        {
+          "source": "Il Post",
+          "summary": "In una settimana il titolo ha perso circa il 15%: pesano i pagamenti a fornitori rinviati al 2027, i fermi in Nord America e lo stop di Melfi dal 21 dicembre al 10 febbraio.",
+          "title": "Stellantis, azioni ai minimi dopo il rinvio dei pagamenti ai fornitori",
+          "url": "https://www.ilpost.it/2026/12/17/cali-azioni-stellantis/"
+        },
+        {
+          "source": "ANSA",
+          "summary": "La tassa per chi trasferisce la residenza all'estero scatterà sopra i 2 milioni di patrimonio finanziario e riguarderà i trasferimenti verso i Paesi della black list fiscale.",
+          "thread": {
+            "added": "2026-12-18",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, cambia l'exit tax: soglia a 2 milioni e stretta sui paradisi fiscali",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/manovra-cambia-la-exit-tax-soglia-a-2-milioni-e-stretta-sui-paradisi-fiscali_2a610d5d-f560-44b9-9a5b-1bfb0012ea6d.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Operazione della Polizia postale coordinata dalla Procura di Caltanissetta: cinque arresti in flagranza, dodici denunce e perquisizioni in nove regioni italiane.",
+          "title": "Pedopornografia online, 5 arresti e perquisizioni in nove regioni",
+          "url": "https://www.ansa.it/sicilia/notizie/2026/12/17/pedopornografia-on-line-5-arresti-e-12-denunce-perquisizioni-in-9-regioni_5a839f3d-4738-4592-bdee-98a924ed6721.html"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "I leader europei confermano il sostegno a Kiev con Zelensky a Bruxelles. Von der Leyen annuncia 3 miliardi da erogare subito, in attesa del nuovo prestito europeo.",
+          "thread": {
+            "added": "2026-12-18",
+            "id": "negoziati-ucraina"
+          },
+          "title": "Ucraina, Zelensky al vertice Ue: subito altri 3 miliardi",
+          "url": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/17/ansa-zelensky-vede-i-vertici-ue-altri-3-miliardi-in-attesa-del-prestito_5102736d-d278-43cb-8927-c28e9099cabf.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Camera 415 a 5, Senato 98 a 1: la legge dà a vittime e Congresso strumenti per ottenere i documenti non pubblicati. L'amministrazione annuncia ricorsi in tribunale.",
+          "title": "Usa, il Congresso supera il veto di Trump sui file Epstein",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/epstein-via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump_2878a64e-2c82-47b7-b238-f0e139e645ca.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Telefonata con il premier israeliano: Meloni chiede passi concreti, dal contrasto alle violenze dei coloni estremisti allo sblocco dei fondi dell'Anp.",
+          "title": "Medio Oriente, Meloni sente Eisenkot: stop ai coloni violenti e fondi all'Anp",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/17/meloni-sente-eisenkot-israele-contrasti-coloni-estremisti-e-sblocchi-fondi-dellanp_9af9de6c-e51e-4a03-99fe-61300f14b880.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "Il Post",
+          "summary": "Con l'accordo da un miliardo di dollari con la FTC Usa, Google offrirà una versione della ricerca senza risposte generate dall'AI nei prossimi mesi in tutto il mondo.",
+          "title": "Google, le scuole potranno usare la ricerca senza l'AI",
+          "url": "https://www.ilpost.it/2026/12/17/google-studenti-intelligenza-artificiale-ricerca"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-18T07:15:00+01:00"
+}
