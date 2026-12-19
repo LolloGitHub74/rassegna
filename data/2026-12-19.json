@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-19",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Prosegue senza intesa il confronto sull'Ucraina e Schlein chiede uno sforzo unitario. Avs avverte: senza un accordo sul programma non ci possono essere primarie di coalizione.",
+          "thread": {
+            "added": "2026-12-19",
+            "id": "centrosinistra-alleanza"
+          },
+          "title": "Campo largo, Pd e M5s trattano a oltranza su Kiev",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/pd-e-m5s-trattano-a-oltranza-su-kiev-schlein-richiama-ad-uno-sforzo-unitario_92a962ca-301d-4f67-b88c-e3ceaf730023.html"
+        },
+        {
+          "source": "Il Sole 24 Ore",
+          "summary": "La commissione Bilancio approva l'emendamento sul condono e ritira la stretta sugli acquisti di AI e cloud della Pa. Lavori anche di notte per portare il testo in Aula.",
+          "thread": {
+            "added": "2026-12-19",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, in commissione ok al condono con silenzio-assenso",
+          "url": "https://www.ilsole24ore.com/art/manovra-ultime-notizie-salta-stretta-acquisti-intelligenza-artificiale-pa-AJm6X8pC"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "Sky TG24",
+          "summary": "Aumento di un quarto di punto, in vigore dal 23 dicembre. Lagarde non si impegna sulle prossime mosse: per alcuni analisti il ciclo di rialzi è finito, per altri no.",
+          "title": "Bce, nuovo rialzo dei tassi: il deposito sale al 2,75%",
+          "url": "https://tg24.sky.it/economia/2026/12/17/tassi-bce-lagarde-oggi"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Via Nazionale vede un'incertezza elevata: occupazione e ore lavorate in aumento di circa l'1% nel 2026, poi in rallentamento allo 0,6% medio nel 2027-29.",
+          "title": "Bankitalia conferma la crescita, ma l'inflazione sale",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/bankitalia-conferma-la-crescita-ma-cresce-linflazione-incertezza-elevata_24b90e06-6715-4793-8baa-48169785bf18.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il gommone, partito dalla Libia, si è schiantato sulla costa: tra le vittime donne e bambini, 32 le persone soccorse. La Procura di Agrigento apre un'inchiesta.",
+          "title": "Migranti, gommone contro gli scogli a Lampedusa: almeno 14 morti",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-con-migranti-a-bordo-contro-la-scogliera-a-lampedusa-almeno-14-morti_96342136-aa0e-4895-a866-eb2905301958.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Un anno e quattro mesi a Enrico Forzese, coordinatore provinciale di Futuro nazionale, per il gruppo Avanguardia Torino. Assolto dalle accuse legate alla legge Scelba.",
+          "title": "Torino, referente di Vannacci condannato per istigazione all'odio razziale",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/referente-torinese-di-vannacci-condannato-per-istigazione-a-odio-razziale_b911774c-a49f-4cda-9791-86cf94bcfe5a.html"
+        },
+        {
+          "source": "Il Post",
+          "summary": "Pena di 425 mesi nel processo federale legato all'uccisione del ceo di UnitedHealthcare Brian Thompson. Il processo statale per omicidio partirà il 9 febbraio 2027.",
+          "title": "Usa, Luigi Mangione condannato a oltre 35 anni",
+          "url": "https://www.ilpost.it/2026/12/18/luigi-mangione-condanna-stalking/"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Per Bruxelles sono una grave minaccia alla libertà di navigazione: almeno otto navi colpite in un giorno, secondo i media in risposta al blocco Usa dei porti iraniani.",
+          "thread": {
+            "added": "2026-12-19",
+            "id": "crisi-iran-usa"
+          },
+          "title": "Hormuz, l'Ue: inaccettabili gli attacchi dell'Iran alle navi",
+          "url": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/18/ue-inaccettabili-gli-attacchi-delliran-contro-navi-commerciali-grave-minaccia_348deb54-1e90-4150-b355-0048f56500ee.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Il Bundesrat la istituisce con il sì di dodici Land. Secondo Bild e Welt, il ministro dell'Interno Dobrindt vorrebbe non convocarla, bloccandola sul nascere.",
+          "title": "Germania, una commissione valuterà la messa al bando di AfD",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/senato-tedesco-crea-commissione-per-valutare-messa-al-bando-afd_dd166437-dd14-405e-89f5-9206d5ddbeee.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Trump avverte Seul che i soldati americani potrebbero lasciare il Paese se non verrà colmato il deficit commerciale con gli Stati Uniti. Spera ancora in una soluzione.",
+          "title": "Corea del Sud, Trump minaccia di ritirare le truppe Usa",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/trump-avverte-seul-ritireremo-le-truppe-se-non-salderete-il-deficit-con-gli_8a4996bd-478b-487a-9319-69319c22eaea.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "La famiglia di un uomo morto a maggio accusa il chatbot di X di avergli dato consigli dannosi, spingendolo al gioco. Per il Wall Street Journal è la prima causa del genere.",
+          "title": "AI, negli Usa la prima causa contro Grok per la morte di un uomo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/causa-negli-usa-contro-grok-lia-di-x-avrebbe-spinto-un-uomo-al-gioco_2ae6efab-eca0-4c15-94d3-560ef69055b1.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "La rivista premia i progressi dei sistemi di AI nella ricerca matematica, ma ricorda che molte delle dimostrazioni prodotte non sono ancora state verificate.",
+          "title": "Science, l'impatto dell'AI sulla matematica è la scoperta dell'anno",
+          "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/18/limpatto-dellia-sulla-matematica-e-la-scoperta-dellanno-per-science-_071735d3-c5ed-4aa3-b441-6ef7151fa80b.html"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-19T07:15:00+01:00"
+}
