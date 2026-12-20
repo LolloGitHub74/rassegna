@@ -38,11 +38,11 @@
   ],
   "threads": [
     {
-      "count": 51,
+      "count": 55,
       "created": "2026-11-09",
       "first": "2026-11-03",
       "id": "manovra-2027",
-      "last": "2026-12-19",
+      "last": "2026-12-20",
       "status": "aperto",
       "theme": "economia",
       "title": "Manovra 2027"
@@ -143,7 +143,7 @@
       "first": "2026-11-17",
       "id": "legge-elettorale",
       "last": "2026-11-29",
-      "status": "aperto",
+      "status": "chiuso",
       "theme": "politica",
       "title": "La nuova legge elettorale"
     },

@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-20",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Dopo una notte di votazioni, mandato ai relatori. Il testo arriva in Aula alla Camera domenica pomeriggio, con fiducia e voto finale in settimana, poi va al Senato.",
+          "thread": {
+            "added": "2026-12-20",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, ok della commissione Bilancio: oggi il testo in Aula",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula_d5db3131-2877-447d-9374-ff1add2e0f24.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "La premier difende il silenzio-assenso sulle vecchie domande di condono: niente sanatoria per nuovi abusi. Avs: oltre 630 milioni in più al Ponte, la maggioranza contesta.",
+          "thread": {
+            "added": "2026-12-20",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, Meloni difende il condono. Scontro sul Ponte",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Ok in commissione: vale nel 2027 per i giovani assunti per la prima volta a tempo indeterminato nel settore privato, con redditi da lavoro dipendente fino a 40mila euro.",
+          "thread": {
+            "added": "2026-12-20",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, sconto Irpef del 30% per gli under 30 al primo posto fisso",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/manovra-via-libera-al-taglio-irpef-del-30-per-under-30-al-primo-posto_18ae8fda-5ed2-48e7-912a-db3d34e352b2.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "La commissione cancella la rateizzazione obbligatoria in dieci anni dei crediti del Superbonus utilizzabili in compensazione nel 2027. Il testo passa ora all'esame dell'Aula.",
+          "thread": {
+            "added": "2026-12-20",
+            "id": "manovra-2027"
+          },
+          "title": "Superbonus, salta lo spalma-crediti in dieci anni",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_7476b2f4-9198-4987-97d1-3e60f32f4c91.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Al processo contro sei militari per i ritardi nei soccorsi parlano i consulenti delle Ong: per loro il naufragio del 2023, con 94 morti, non fu una fatalità.",
+          "title": "Naufragio di Cutro, le Ong: il peggioramento del mare era prevedibile",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/processo-cutro-consulente-ong-il-peggioramento-del-mare-non-era-imprevedibile_5ffddb99-f937-4e14-8f34-cf89cfb3305c.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Il gip non convalida l'arresto in flagranza ma dispone il carcere per il 27enne accusato di atti persecutori: la giovane si faceva accompagnare ogni giorno all'università.",
+          "title": "Milano, aggredì una ragazza all'università: disposto il carcere",
+          "url": "https://ansa.it/sito/notizie/cronaca/2026/12/19/aggredisce-una-ragazza-alluniversita-a-milano-disposto-il-carcere_57df6f3c-290f-4b6f-8dc3-4e622b3c4c5e.html"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "Il Post",
+          "summary": "Per il presidente Dan i droni che hanno colpito tre navi mercantili vicino a Sulina sono partiti dalla Crimea. Un F-16 romeno abbatte un drone, l'Europa condanna Mosca.",
+          "title": "Mar Nero, la Romania accusa la Russia per tre navi colpite",
+          "url": "https://www.ilpost.it/2026/12/19/navi-mercantili-colpite-droni-mar-nero-romania/"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Secondo il New York Times l'amministrazione ha notificato il Congresso prima dell'arrivo della nuova maggioranza democratica, superando le obiezioni dei dem.",
+          "title": "Israele, Trump accelera la vendita di armi per 7 miliardi",
+          "url": "https://ansa.it/sito/notizie/mondo/2026/12/19/il-nyt-lamministrazione-trump-spinge-liter-per-7-miliardi-in-armi-a-israele_40abe017-7d84-486d-abcd-7966b8072a86.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Il presidente cubano dice di non volere uno scontro militare con gli Stati Uniti, ma avverte che un attacco avrebbe conseguenze pesanti. Resta alta la tensione con Washington.",
+          "title": "Cuba, Díaz-Canel avverte gli Usa: «Sarà l'inferno se ci attaccano»",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/19/presidente-cuba-avverte-gli-usa-sara-linferno-se-ci-attaccano_c5e04922-e2db-4517-aa36-d26082c64c78.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "Sky TG24",
+          "summary": "Neel Nanda, che guidava un gruppo di ricerca sulla sicurezza a Google DeepMind, lascia l'azienda: teme che l'AI corra troppo e che i controlli diventino inefficaci.",
+          "title": "AI, ricercatore di Google si dimette: rischio di una «Chernobyl dell'AI»",
+          "url": "https://tg24.sky.it/tecnologia/2026/12/19/ricercatore-google-allarme-chernobyl-ai"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-20T07:15:00+01:00"
+}
