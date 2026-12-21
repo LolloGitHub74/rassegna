@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-21",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il ministro Ciriani pone la fiducia in Aula: il voto è oggi, quello finale martedì sera. Poi la manovra passa al Senato per l'approvazione definitiva entro fine anno.",
+          "thread": {
+            "added": "2026-12-21",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, il governo pone la fiducia alla Camera: martedì il voto finale",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/flash/2026/12/20/il-governo-pone-la-fiducia-in-aula-alla-camera-sulla-manovra-martedi-il-voto_981cf582-23f6-46f8-a0b3-5b30d52d46c1.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Un emendamento dei relatori mette a disposizione dei parlamentari di maggioranza circa 183 milioni, anche per micro-interventi. Le opposizioni protestano.",
+          "thread": {
+            "added": "2026-12-21",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, 183 milioni in tre anni a disposizione dei parlamentari",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_291b88ca-7da2-4ba4-b5bf-f6dc536cc4b0.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "I due consiglieri regionali di Italia Viva potrebbero non votare il bilancio della Regione: la maggioranza di centrosinistra scenderebbe da 25 a 23 voti su 41.",
+          "thread": {
+            "added": "2026-12-21",
+            "id": "centrosinistra-alleanza"
+          },
+          "title": "Toscana, Italia Viva minaccia di non votare il bilancio: rottura con Giani",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/20/renzi-minaccia-di-non-votare-il-bilancio-della-regione-toscana.-rottura-con_8181f5e6-c4a6-4637-9d55-f93f8461d3cc.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Tra Vigilia e Santo Stefano circa 645 euro a famiglia: regali in calo del 4%, crescono cibo e viaggi. Per l'associazione pesa l'inflazione, ancora sopra il 5%.",
+          "thread": {
+            "added": "2026-12-21",
+            "id": "caro-vita-bollette"
+          },
+          "title": "Natale, per il Codacons spesa da 17,3 miliardi",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/20/codacons-per-natale-spesa-da-173-miliardi-di-euro_77afff51-af1b-4497-b6c8-da81a085e261.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Recuperati altri corpi, tra le vittime molti bambini. Il ministro dell'Interno, sull'isola, esclude sottovalutazioni; la Procura di Agrigento ascolta i 32 superstiti.",
+          "title": "Lampedusa, i morti salgono a 19. Piantedosi: nessuna sottovalutazione",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html"
+        },
+        {
+          "source": "AGI",
+          "summary": "Nell'indagine di Pavia sul presunto insabbiamento del 2017, per l'accusa la famiglia Sempio avrebbe pagato tra 35 e 45mila euro per l'archiviazione. Accuse da verificare.",
+          "title": "Garlasco, le intercettazioni degli ex avvocati di Sempio",
+          "url": "https://www.agi.it/cronaca/news/2026-12-19/garlasco-intercettazioni-avvocati-sempio-40510153/"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "AGI",
+          "summary": "Nella notte la Russia lancia oltre 300 droni: a Zaporizhzhia tre morti e venti feriti. L'Ucraina attacca il ponte di Crimea, sospeso il traffico ferroviario.",
+          "thread": {
+            "added": "2026-12-21",
+            "id": "negoziati-ucraina"
+          },
+          "title": "Ucraina, raid russo su Zaporizhzhia. Droni di Kiev sul ponte di Crimea",
+          "url": "https://www.agi.it/estero/news/2026-12-20/russia-ucraina-russia-ponte-crimea-zaporizhzhia-40517588/"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Il premier israeliano dice che le truppe non lasceranno la Striscia nel prossimo futuro. Hamas lo accusa di violare il cessate il fuoco, mentre continuano i raid.",
+          "title": "Gaza, Eisenkot esclude il ritiro. Hamas: disprezzo per la tregua",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/hamas-accusa-eisenkot-palese-disprezzo-del-cessate-il-fuoco-a-gaza_77b1e0f9-53ec-4394-bd3f-5e40d458d970.html"
+        },
+        {
+          "source": "AGI",
+          "summary": "Durante le manifestazioni contro il nuovo governo israeliano oltre 43 agenti sono rimasti feriti e almeno 45 manifestanti sono stati fermati, secondo la polizia.",
+          "title": "Israele, scontri alle proteste contro Eisenkot: 43 agenti feriti",
+          "url": "https://www.agi.it/estero/news/2026-12-19/scontri-israele-eisenkot-feriti-40515656/"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "Il Post",
+          "summary": "Sui social si attribuiscono ad Astra 6.3 capacità di sorveglianza inquietanti, ma i test di giornalisti e ricercatori le hanno confermate solo in parte.",
+          "title": "AI, le capacità del nuovo modello di OpenAI sono state esagerate",
+          "url": "https://ilpost.it/2026/12/20/capacita-astra-openai-esagerate"
+        },
+        {
+          "source": "AGI",
+          "summary": "Le agenzie denunciano la perdita di ingaggi per le modelle generate con l'AI, dopo un'inchiesta del Guardian su Asos e l'uso di modelli virtuali non dichiarati.",
+          "title": "Moda, le agenzie di modelle contro l'intelligenza artificiale",
+          "url": "https://www.agi.it/estero/news/2026-12-20/agenzia-modelle-intelligenza-artificiale--40513031/"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-21T07:15:00+01:00"
+}
