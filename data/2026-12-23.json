@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-23",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "La legge di bilancio passa con 210 voti favorevoli e 139 contrari e va al Senato per la seconda lettura. Le opposizioni attaccano le micro-norme: «legge mancia».",
+          "thread": {
+            "added": "2026-12-23",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, ok della Camera con 210 sì: ora il Senato",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato_ead39e19-ac11-431c-94bf-13899e5fce50.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Dopo una lunga trattativa il centrosinistra trova l'accordo sul programma, con una formula generica sull'Ucraina. +Europa critica il rinvio e lascia in dubbio le primarie.",
+          "thread": {
+            "added": "2026-12-23",
+            "id": "centrosinistra-alleanza"
+          },
+          "title": "Campo largo, intesa sul programma. +Europa si smarca su Kiev",
+          "update": true,
+          "url": "https://ansa.it/sito/notizie/politica/2026/12/22/il-campo-largo-trova-lintesa-sul-programma-sintesi-per-litalia_e11ae75e-44d3-4648-b098-7846714b8904.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il governo si impegna a un confronto con Regioni ed enti locali sulla norma della manovra. Le Regioni del Nord annunciano ricorso alla Consulta, 22 leghisti non votano.",
+          "thread": {
+            "added": "2026-12-23",
+            "id": "manovra-2027"
+          },
+          "title": "Idroelettrico, il governo apre un tavolo con le Regioni",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/manovra-sullidroelettrico-impegno-del-governo-ad-avviare-un-tavolo-di-confronto_d8c237c1-30a5-4afc-93f4-3377d1f8c0c9.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Il tribunale di Milano assolve gli ex vertici del Monte dei Paschi con la formula «il fatto non sussiste» nel processo sui crediti deteriorati della banca senese.",
+          "title": "Mps, assolti Viola, Profumo e Tononi sui crediti deteriorati",
+          "url": "https://www.ansa.it/lombardia/notizie/2026/12/22/crediti-deteriorati-mps-assolti-viola-profumo-e-tononi_f7877f96-abb0-464e-adeb-987b7ea0ed9b.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il Consiglio dei ministri, su proposta di Piantedosi, scioglie il Comune in base alla norma sulle infiltrazioni della criminalità organizzata: commissari per 18 mesi.",
+          "title": "Gioia Tauro, il governo scioglie il Consiglio comunale",
+          "url": "https://ansa.it/calabria/notizie/2026/12/22/cdm-approva-scioglimento-del-comune-di-gioia-tauro-commissariato-per-18-mesi_9eca172c-f82f-465f-9306-d6af82fedbef.html"
+        },
+        {
+          "source": "AGI",
+          "summary": "Il tribunale argentino di San Isidro condanna il neurochirurgo Luque a 10 anni e altri membri dello staff medico a pene tra 8 e 9 anni. Nessuno andrà subito in carcere.",
+          "title": "Maradona, condannati i medici: fino a 10 anni",
+          "url": "https://www.agi.it/estero/news/2026-12-22/maradona-morte-condanne-imputati-40565064/"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "Il Post",
+          "summary": "Breve visita del premier israeliano a Mar-a-Lago, centrata sulla guerra con l'Iran. Dopo il colloquio Trump dice che non c'è un «piano immediato» per l'Iran.",
+          "thread": {
+            "added": "2026-12-23",
+            "id": "crisi-iran-usa"
+          },
+          "title": "Israele, primo incontro tra Eisenkot e Trump",
+          "url": "https://www.ilpost.it/2026/12/22/primo-incontro-gadi-eisenkot-donald-trump/"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "Il Sole 24 Ore",
+          "summary": "Il nuovo modello di frontiera ha trovato oltre 100 vulnerabilità sconosciute in 48 ore. Sarà aperto solo a organizzazioni selezionate e a gestori di infrastrutture critiche.",
+          "title": "Google lancia Gemini Titanium, AI per la cybersecurity",
+          "url": "https://www.ilsole24ore.com/art/arriva-gemini-titanium-primo-modello-di-frontiera-google-dedicato-cybersecurity-AJ77pTpC"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Secondo dati Auditel e Comscore di ottobre ChatGpt è in testa con 14,7 milioni di utenti, seguito da Gemini con 8,1 milioni. Crescono streaming e social.",
+          "title": "AI, ChatGpt usato da 14,7 milioni di italiani al mese",
+          "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/22/ia-streaming-e-social-come-cambiano-i-consumi-digitali-degli-italiani_b2da9fe8-1560-4b86-bfeb-134dd97ecf2c.html"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [
+        {
+          "source": "Il Post",
+          "summary": "Per il Consiglio dei ministri la materia è di competenza statale: la legge regionale sul suicidio assistito finisce alla Corte costituzionale, come altre prima.",
+          "title": "Fine vita, il governo impugna la legge dell'Umbria",
+          "url": "https://www.ilpost.it/2026/12/22/governo-impugna-legge-suicidio-assistito-umbria/"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Via libera definitivo all'unanimità al Senato per il registro degli orfani di femminicidio, cioè dei figli delle donne uccise. Il testo è ora legge.",
+          "title": "Femminicidi, il registro degli orfani diventa legge",
+          "url": "https://ansa.it/sito/notizie/politica/2026/12/22/ok-definitivo-al-registro-degli-orfani-di-femminicidi-voto-unanime-al-senato_4ae9192e-62dc-4e79-84f7-1f9adceee874.html"
+        }
+      ],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-23T07:15:00+01:00"
+}
