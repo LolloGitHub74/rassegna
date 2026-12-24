@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-24",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "Il Post",
+          "summary": "Il decreto approvato dal Consiglio dei ministri sposta a dicembre 2027 il pagamento degli arretrati ai magistrati, circa 727 milioni. Stop anche agli aumenti delle multe.",
+          "title": "Milleproroghe, rinviati gli arretrati agli stipendi dei magistrati",
+          "url": "https://www.ilpost.it/2026/12/23/governo-rinvio-pagamento-arretrati-stipendi-magistrati-milleproroghe"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Via libera definitivo del Senato al piano straordinario per l'area del bradisismo, con il presidente della Campania commissario fino al 2036. Pd e Italia Viva si astengono.",
+          "title": "Campi Flegrei, il decreto è legge: sì anche del M5s",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/il-decreto-campi-flegrei-e-legge.-ok-al-senato-il-m5s-vota-si_317d59d2-96cc-4aec-885e-11bb0a16e9fa.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il Milleproroghe estende fino a fine 2027 la possibilità di contratti a termine oltre i 12 mesi ed entro i 24, con una causale concordata tra datore e lavoratore.",
+          "title": "Lavoro, contratti a termine fino a 24 mesi con causale individuale",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/23/piu-flessibilita-sui-contratti-a-tempo-un-altro-rinvio-nel-2027_c5455377-9910-4de3-b787-91990346e60f.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Il segretario al Tesoro Usa Bessent annuncia che Washington e Pechino estendono la tregua sui dazi fino al 10 luglio 2027.",
+          "title": "Dazi, Usa e Cina prorogano la tregua commerciale fino a luglio 2027",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/bessent-usa-e-cina-prorogano-la-tregua-commerciale-fino-al-10-luglio-2027_f0468d67-a3b1-439c-8cd7-dbb1bdceec52.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Bruno Valensise ascoltato come persona informata sui fatti nell'inchiesta sul presunto archivio illecito dell'intelligence, in cui è indagato l'ex direttore Mario Parente.",
+          "title": "Servizi segreti, sentito dai pm il direttore dell'Aisi sull'archivio",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/larchivio-dei-servizi-il-direttore-dellaisi-sentito-dai-pm_604c2ad9-d094-4679-b0b6-99792d0df084.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Un uomo è stato fermato a Città Sant'Angelo dopo aver ucciso la moglie in Liguria e la figlia di 22 anni in Abruzzo. Attesa l'udienza di convalida del fermo a Pescara.",
+          "title": "Femminicidi, uccide la moglie in Liguria e la figlia in Abruzzo",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/ammazza-la-moglie-in-liguria-poi-va-fino-in-abruzzo-e-uccide-la-figlia-22enne_5461ce06-7856-46e8-afa9-259e27fc67eb.html"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Russia e Ucraina sospendono le ostilità per 48 ore, dopo una giornata di raid russi su Kiev. Sono previste altre due tregue, a Capodanno e al Natale ortodosso.",
+          "thread": {
+            "added": "2026-12-24",
+            "id": "negoziati-ucraina"
+          },
+          "title": "Ucraina, scatta la tregua di Natale di 48 ore",
+          "url": "https://ansa.it/sito/notizie/topnews/2026/12/23/scatta-la-tregua-di-natale-di-48-ore-fra-la-russia-e-lucraina_f04935aa-5159-4287-9e1a-50bbd1b6104b.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Dopo l'incontro con Eisenkot, il presidente Usa dice che appoggerà un'azione israeliana se Hamas non consegnerà le armi. Resta fragile la tregua nella Striscia.",
+          "title": "Gaza, Trump: se Hamas non si disarma sosterremo un intervento di Israele",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/trump-se-hamas-non-si-disarma-sosterremo-un-intervento-di-israele_1f51edc9-70b2-486e-ae60-917d624c4b81.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Dopo la visita di Kallas al nuovo governo Eisenkot, Bruxelles riattiva il dialogo; Israele si impegna sul piano di pace per Gaza e contro le violenze in Cisgiordania.",
+          "title": "Ue e Israele, concordata una roadmap per rilanciare i rapporti",
+          "url": "https://www.ansa.it/ansamed/it/notizie/rubriche/politica/2026/12/23/ue-e-israele-concordano-una-roadmap-per-rilanciare-le-relazioni-bilaterali_2c832fb5-c44c-4679-9f39-d0ab0a63d7c2.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il progetto sarà esaminato dal Comitato permanente dell'Assemblea nazionale del popolo dal 28 al 31 dicembre. Il testo non è ancora stato reso pubblico.",
+          "title": "Cina, verso una legge nazionale sull'intelligenza artificiale",
+          "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/23/la-cina-verso-una-legge-nazionale-sullia-esame-dal-28-dicembre_336003b4-d8db-4908-9314-506e13b1146b.html"
+        },
+        {
+          "source": "Il Sole 24 Ore",
+          "summary": "Per Antonio Carcaterra l'AI sta sostituendo le mansioni più semplici, di solito affidate ai giovani al primo impiego: servono nuove competenze e più consapevolezza.",
+          "title": "AI e giovani, il rettore della Sapienza: rischi per il primo lavoro",
+          "url": "https://www.ilsole24ore.com/art/competenze-nuove-e-consapevolezza-proteggere-giovani-rischi-ai-AJ8dWquC"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [
+        {
+          "source": "AGI",
+          "summary": "Un terremoto di magnitudo 4.0 apre uno sciame sismico nell'area del bradisismo, il giorno dopo il via libera definitivo al decreto con il piano straordinario.",
+          "title": "Campi Flegrei, scossa di magnitudo 4.0: sciame in corso",
+          "url": "https://www.agi.it/cronaca/news/2026-12-23/terremoto-sisma-campi-flegrei-40580344/"
+        }
+      ],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Ok definitivo del Senato con 86 sì e 53 no: tutte le opposizioni votano contro. La ministra Locatelli parla di una svolta, con un impegno complessivo di 330 milioni.",
+          "title": "Caregiver familiari, la legge è approvata",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/23/locatelli-legge-sui-caregiver-e-una-svolta-da-fondi-certi-e-risposte_cf32189d-d4f7-456e-a53d-edf2a570ea51.html"
+        }
+      ],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-24T07:15:00+01:00"
+}
