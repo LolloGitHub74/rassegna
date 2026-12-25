@@ -38,14 +38,34 @@
   ],
   "threads": [
     {
-      "count": 28,
+      "count": 10,
+      "created": "2026-11-09",
+      "first": "2026-11-03",
+      "id": "attacchi-informatici-italia",
+      "last": "2026-12-25",
+      "status": "aperto",
+      "theme": "sicurezza",
+      "title": "Attacchi informatici all'Italia"
+    },
+    {
+      "count": 29,
       "created": "2026-11-09",
       "first": "2026-11-04",
       "id": "negoziati-ucraina",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "status": "aperto",
       "theme": "esteri",
       "title": "Ucraina, i negoziati di pace"
+    },
+    {
+      "count": 16,
+      "created": "2026-11-09",
+      "first": "2026-11-03",
+      "id": "caro-vita-bollette",
+      "last": "2026-12-25",
+      "status": "aperto",
+      "theme": "economia",
+      "title": "Caro vita e bollette"
     },
     {
       "count": 60,
@@ -78,16 +98,6 @@
       "title": "Centrosinistra, verso un programma comune"
     },
     {
-      "count": 15,
-      "created": "2026-11-09",
-      "first": "2026-11-03",
-      "id": "caro-vita-bollette",
-      "last": "2026-12-21",
-      "status": "aperto",
-      "theme": "economia",
-      "title": "Caro vita e bollette"
-    },
-    {
       "count": 8,
       "created": "2026-11-09",
       "first": "2026-11-04",
@@ -108,22 +118,12 @@
       "title": "AI e Borsa, il crollo dei titoli"
     },
     {
-      "count": 9,
-      "created": "2026-11-09",
-      "first": "2026-11-03",
-      "id": "attacchi-informatici-italia",
-      "last": "2026-12-06",
-      "status": "aperto",
-      "theme": "sicurezza",
-      "title": "Attacchi informatici all'Italia"
-    },
-    {
       "count": 10,
       "created": "2026-11-10",
       "first": "2026-11-09",
       "id": "caso-nvidia-huang",
       "last": "2026-12-04",
-      "status": "aperto",
+      "status": "chiuso",
       "theme": "tech",
       "title": "Nvidia, il caso Huang"
     },

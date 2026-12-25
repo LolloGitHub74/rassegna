@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-25",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "La premier visita il contingente italiano a Butmir per gli auguri di Natale e parla in collegamento alle truppe all'estero: la pace, dice, ha sempre un costo.",
+          "title": "Meloni dai militari in Bosnia: «La pace si difende anche con la forza»",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "Il Sole 24 Ore",
+          "summary": "Borse europee a mezzo servizio in lieve rialzo e Wall Street in crescita dopo la proroga della tregua commerciale. Il Brent scende sotto i 90 dollari, il gas sotto i 65 euro.",
+          "thread": {
+            "added": "2026-12-25",
+            "id": "caro-vita-bollette"
+          },
+          "title": "Mercati, rally di Natale con la tregua Usa-Cina. Gas sotto i 65 euro",
+          "url": "https://ilsole24ore.com/art/borsa-ultime-notizie-indici-giovedi-24-dicembre-2026-AJYHP9vC"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il procuratore di Agrigento, che indaga sul naufragio con 21 vittime, cita le parole di Mattarella e chiede una riflessione su come l'Italia affronta le migrazioni.",
+          "title": "Lampedusa, il procuratore: da rivedere l'atteggiamento del Paese sui migranti",
+          "url": "https://www.ansa.it/ansamed/it/notizie/rubriche/politica/2026/12/24/procuratore-agrigento-da-rivedere-latteggiamento-del-paese-sui-migranti_93331141-6edc-4b85-b963-1a94dedb9e95.html"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Kiev propone di estendere il cessate il fuoco senza interruzioni per due settimane. Putin dice che nessuno ha chiesto una proroga e mette in dubbio la legittimità di Zelensky.",
+          "thread": {
+            "added": "2026-12-25",
+            "id": "negoziati-ucraina"
+          },
+          "title": "Ucraina, Zelensky chiede due settimane di tregua. Putin: nessuna richiesta",
+          "update": true,
+          "url": "https://ansa.it/sito/notizie/mondo/2026/12/24/putin-mette-in-dubbio-la-legittimita-di-zelensky-per-firmare-la-pace.-kiev-gia_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "AGI",
+          "summary": "Il ceo di OpenAI vuole un ente che fissi limiti comuni ai sistemi più potenti, con prove di sicurezza obbligatorie per superarli e che allarghi l'accesso ai benefici dell'AI.",
+          "title": "AI, Altman chiede un'agenzia federale Usa per la sicurezza",
+          "url": "https://www.agi.it/economia/news/2026-12-24/ia-altman-agenzia-federale-usa--40611805/"
+        },
+        {
+          "source": "AGI",
+          "summary": "Secondo l'Osservatorio di Tinexta Cyber da ottobre la maggior parte degli attacchi usa strumenti automatici con AI; in Italia rubate circa 2,5 milioni di credenziali.",
+          "thread": {
+            "added": "2026-12-25",
+            "id": "attacchi-informatici-italia"
+          },
+          "title": "Cyberattacchi, otto su dieci ormai sono guidati dall'AI",
+          "url": "https://www.agi.it/cronaca/news/2026-12-24/cyberattacchi-ai-come-difendersi-40610147/"
+        },
+        {
+          "source": "Il Post",
+          "summary": "Il tribunale di Amsterdam blocca la vendita degli occhiali smart dal 24 dicembre, con penali fino a 10 milioni di euro in caso di violazioni. Meta annuncia ricorso.",
+          "title": "Paesi Bassi, vietata la vendita degli occhiali intelligenti di Meta",
+          "url": "https://www.ilpost.it/2026/12/24/paesi-bassi-divieto-vendita-occhiali-smart-meta/"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Nella messa della notte a San Pietro Leone XIV invita a stare accanto a chi soffre e prega perché la pace del Natale si diffonda nel mondo. Oggi l'Urbi et orbi.",
+          "title": "Natale, il Papa: «Servire l'umanità dove è ferita e umiliata»",
+          "url": "https://www.ansa.it/vaticano/notizie/2026/12/24/il-papa-alla-messa-di-natale-a-san-pietro-servire-lumanita-dove-e-ferita_d41bd0d7-768b-43ea-b5c8-b65bdaea948d.html"
+        }
+      ],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-25T07:15:00+01:00"
+}
