@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-26",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il Consiglio dei ministri è convocato per martedì: atteso il decreto che proroga al 2027 gli aiuti militari a Kiev, in scadenza a fine anno. La Lega chiede garanzie.",
+          "thread": {
+            "added": "2026-12-26",
+            "id": "negoziati-ucraina"
+          },
+          "title": "Governo, il 29 dicembre in Cdm il decreto sulle armi all'Ucraina",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/24/consiglio-dei-ministri-convocato-il-29-dicembre-atteso-il-decreto-ucraina_f760c8d7-7ba4-4b88-80ec-ed4d74bc9c5e.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "Il Post",
+          "summary": "La società dei pagamenti digitali ha rilevato il 10 dicembre un accesso non autorizzato: sottratti dati di carte, in pochi casi con il codice Cvv. Avvisato il Garante privacy.",
+          "thread": {
+            "added": "2026-12-26",
+            "id": "attacchi-informatici-italia"
+          },
+          "title": "Nexi, attacco informatico: rubati dati di 42mila transazioni",
+          "url": "https://www.ilpost.it/2026/12/25/nexi-attacco-informatico/"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Dopo 48 ore di tregua, con accuse reciproche di violazioni e una donna uccisa a Zaporizhzhia, allarme missilistico ed esplosioni nella capitale. Mosca esclude proroghe.",
+          "thread": {
+            "added": "2026-12-26",
+            "id": "negoziati-ucraina"
+          },
+          "title": "Ucraina, finita la tregua di Natale: esplosioni a Kiev",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/allarme-missilistico-ed-esplosioni-a-kiev-poco-dopo-la-fine-della-tregua_4974950c-f318-4ce8-91fa-6eabcc12893b.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Per il presidente finlandese era probabilmente un missile da crociera, ma non diretto contro la Finlandia. Helsinki indaga anche su un aereo russo a Natale.",
+          "title": "Finlandia, Stubb: l'oggetto abbattuto il 23 dicembre era un missile russo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Nel messaggio di Natale Leone XIV ricorda i bambini colpiti dalle guerre in Ucraina, Gaza e Sudan e chiede di risvegliare le coscienze e difendere la dignità umana.",
+          "title": "Urbi et orbi, il Papa: bambini di Ucraina e Gaza al buio e al freddo",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/il-papa-bambini-ucraina-e-gaza-ancora-avvolti-da-buio-e-freddo_483b0f0c-635e-4c6e-bd5e-c2aae0817500.html"
+        }
+      ],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-26T07:15:00+01:00"
+}
