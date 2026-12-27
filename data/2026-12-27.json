@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-27",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "La Lega è contraria a nuovi invii di armi a Kiev prima del voto, mentre Tajani conferma il sì di Forza Italia senza condizioni. Il decreto è atteso martedì in Cdm.",
+          "thread": {
+            "added": "2026-12-27",
+            "id": "negoziati-ucraina"
+          },
+          "title": "Ucraina, verso il decreto sugli aiuti: altolà della Lega sulle armi",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/26/attesa-per-il-decreto-sugli-aiuti-ucraina-altola-della-lega-sulle_847b08c9-457e-4acc-9d46-4cdee5792478.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Il presidente del Senato pubblica sui social una vignetta per l'anniversario della fondazione del Movimento sociale italiano, il partito nato nel 1946.",
+          "title": "La Russa ricorda la fondazione del Msi: «Una storia meravigliosa»",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/26/la-russa-ricorda-la-fondazione-del-msi-una-storia-meravigliosa_ab697752-d80a-492c-8392-e9806a343470.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Dopo la tregua di Natale la Russia torna a bombardare Kiev: un morto e 13 feriti. Mosca dice che l'operazione militare continua e non c'è data per nuovi negoziati.",
+          "thread": {
+            "added": "2026-12-27",
+            "id": "negoziati-ucraina"
+          },
+          "title": "Ucraina, finita la tregua Mosca riprende i raid: «La guerra va avanti»",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/-mosca-loperazione-speciale-militare-continua-dopo-la-tregua.-bombardata-kiev-_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Il premier polacco denuncia una nuova violazione dello spazio aereo, pochi giorni dopo il missile abbattuto dalla Finlandia e l'attacco alle navi nel Mar Nero.",
+          "title": "Polonia, Tusk: spazio aereo violato da un drone probabilmente russo",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/tusk-violato-il-nostro-spazio-aereo-da-un-drone-probabilmente-russo_f89b0698-4cf7-4e0e-9126-e3b433bd99bc.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Scontri alla manifestazione contro il governo, con 16 agenti tra i feriti. Per Netanyahu il nuovo governo va verso una dittatura; Eisenkot difende il diritto di manifestare.",
+          "title": "Israele, 67 feriti alla protesta di Tel Aviv. Netanyahu attacca Eisenkot",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/media-67-feriti-alla-manifestazione-a-tel-aviv-fra-cui-16-agenti_a39d5645-2930-4015-bedb-cedcdd6bb1e4.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Per l'esperto di sicurezza informatica Alessandro Curioni il 2027 potrebbe essere l'anno in cui cittadini e imprese iniziano a perdere fiducia nel digitale.",
+          "thread": {
+            "added": "2026-12-27",
+            "id": "attacchi-informatici-italia"
+          },
+          "title": "Cybersicurezza, l'esperto: nel 2027 inizieremo a perdere fiducia nel digitale",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/cybersicurezza-nel-2027-inizieremo-a-perdere-fiducia-nel-digitale_91429724-5bbb-4d7c-99d1-37580ce38c5a.html"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Dopo le forti nevicate di Natale il rialzo delle temperature fa salire il pericolo di valanghe sulle Alpi: il rischio è alto soprattutto in Alto Adige.",
+          "title": "Alpi, nevicate record e caldo: allarme valanghe",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/nevicate-record-e-caldo-sulle-alpi-e-allarme-valanghe-_df7278f0-b9f8-452d-8762-4d6b9af6f4e0.html"
+        }
+      ],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Nel giorno di Santo Stefano Leone XIV denuncia chi troppe volte chiede la pace a parole ma in realtà vuole la guerra.",
+          "title": "Il Papa: «Ipocrita chi chiede la pace ma vuole la guerra»",
+          "url": "https://www.ansa.it/vaticano/notizie/2026/12/26/il-papa-troppe-volte-si-chiede-la-pace-ma-si-vuole-la-guerra_d0815523-aad8-4f8b-88c7-8f36b6a725a9.html"
+        }
+      ],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-27T07:15:00+01:00"
+}
