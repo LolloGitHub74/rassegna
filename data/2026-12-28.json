@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-28",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il presidente del Senato immagina Meloni capo dello Stato, non alla prossima scadenza ma a quella successiva. Dal centrosinistra attaccano Pd e Azione.",
+          "thread": {
+            "added": "2026-12-28",
+            "id": "centrosinistra-alleanza"
+          },
+          "title": "Quirinale, La Russa lancia l'ipotesi Meloni: ira del campo largo",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/27/la-russa-per-litalia-vedrei-bene-in-futuro-meloni-presidente-della-repubblica_79d31b65-79b0-4874-a3f6-83a039152a4e.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "La commissione Bilancio del Senato avvia l'esame della legge di bilancio arrivata dalla Camera senza margini di modifica. L'ok definitivo deve arrivare entro il 31 dicembre.",
+          "thread": {
+            "added": "2026-12-28",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, al Senato il testo blindato: voto in Aula lunedì",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "AGI",
+          "summary": "Dopo la decisione del Consiglio di Stato che consente a Snam di interrompere la fornitura, Acciaierie d'Italia firma con Eni un contratto mensile rinnovabile.",
+          "thread": {
+            "added": "2026-12-28",
+            "id": "ex-ilva"
+          },
+          "title": "Ex Ilva, Eni diventa il nuovo fornitore di gas",
+          "url": "https://www.agi.it/economia/news/2026-12-27/ilva-eni-gas-40673994/"
+        },
+        {
+          "source": "Il Sole 24 Ore",
+          "summary": "Secondo il ministero del Lavoro sono oltre 6,2 milioni i lavoratori che ricevono un premio legato ai risultati aziendali, in media 1.647 euro l'anno.",
+          "title": "Lavoro, premi di produttività per 6,2 milioni di dipendenti",
+          "url": "https://www.ilsole24ore.com/art/premi-produttivita-62-milioni-lavoratori-AJbSG4xC"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Secondo Fismo-Confesercenti le vendite promozionali anticipate sul web aggirano i divieti e potrebbero sottrarre fino a 500 milioni ai saldi, che partono il 5 gennaio.",
+          "title": "Saldi, Confesercenti: caos pre-saldi online e sui social",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/fismo-confesercenti-caos-pre-saldi-online-e-sui-social-si-aggirano-i-divieti_23df6eb2-1a52-418a-874f-1f1b4353bf9a.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il candidato sostenuto dal movimento studentesco vince le presidenziali con un'affluenza molto bassa: il partito di Vučić aveva deciso di boicottare il voto.",
+          "title": "Serbia, Saičić della Lista studentesca eletto presidente con l'83,7%",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-eletto-presidente-della-serbia-con-l837-dei-voti_714fcd0e-ea76-450c-9b86-c0420e45e30c.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Coro bipartisan di parlamentari mentre l'amministrazione valuta un'azione militare contro l'isola. Trump accusa L'Avana di costruire droni e missili.",
+          "title": "Cuba, il Congresso Usa avverte Trump: non è una minaccia imminente",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/il-congresso-mette-in-guardia-trump-cuba-non-e-una-minaccia-imminente_86946c23-2558-4265-93bf-5d09b39f887d.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Trump lascerà passare la legge senza firmarla. Per Axios la Casa Bianca ha detto ai repubblicani che quelle norme renderebbero inevitabile un attacco cinese a Taiwan.",
+          "title": "Chip, Trump non firmerà la stretta sull'export: danneggia i rapporti con la Cina",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/trump-non-firmo-la-stretta-sui-controlli-ai-chip-danneggia-i-rapporti-con_86d05747-73d0-4ee0-ad35-4d0301ef29d8.html"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-28T07:15:00+01:00"
+}
