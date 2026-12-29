@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-29",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il governo pone la fiducia in Aula: il voto finale è previsto oggi, in tempo per evitare l'esercizio provvisorio. Le opposizioni attaccano: «manovra della resa», dice il Pd.",
+          "thread": {
+            "added": "2026-12-29",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, fiducia al Senato: oggi il via libera definitivo",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/ultima-battaglia-in-aula-sulla-manovra.-le-opposizioni-allattacco_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Il governo chiede il rispetto del diritto internazionale e segue i circa 600 italiani sull'isola: la loro sicurezza è la priorità. Tajani oggi in Senato con un'informativa.",
+          "thread": {
+            "added": "2026-12-29",
+            "id": "crisi-usa-cuba"
+          },
+          "title": "Cuba, Palazzo Chigi: evitare l'escalation. Tajani riferisce al Senato",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-evitare-lescalation-a-cuba.-seicento-gli-italiani-sullisola-la-loro_c7652dba-7837-4c32-802e-f72513026926.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Manifestazioni di solidarietà con Cuba in molte città: a Roma migliaia di persone, tensioni a Firenze con la delegazione del Pd contestata. Il 9 gennaio corteo nazionale.",
+          "thread": {
+            "added": "2026-12-29",
+            "id": "crisi-usa-cuba"
+          },
+          "title": "Cuba, mobilitazioni in tutta Italia contro l'attacco Usa",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/le-piazze-italiane-si-mobilitano-per-cuba.-tensioni-a-firenze-contestata-la-delegazione-pd_21be016d-9556-4165-a012-729748968bf2.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Borse europee in lieve rialzo, mentre il gas cresce per il timore che i droni cubani rendano rischioso il passaggio delle navi di gas liquefatto americane.",
+          "thread": {
+            "added": "2026-12-29",
+            "id": "caro-vita-bollette"
+          },
+          "title": "Mercati, l'attacco a Cuba non spaventa le Borse ma il gas sale",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/lattacco-a-cuba-non-spaventa-i-mercati-sale-il-gas-con-il-rischio-droni_73b0bfa8-aeaf-47b4-b0ba-db847fb41c92.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Una donna di circa 58 anni è stata trovata morta nel suo appartamento nel quartiere Santa Rita. Il marito si è consegnato agli agenti ed è stato fermato.",
+          "title": "Femminicidi, donna uccisa in casa a Torino: il marito si consegna",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/femminicidio-a-torino-il-marito-si-consegna-alla-polizia_d6ceade5-fc8b-415d-925e-dcabffd97d45.html"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Trump annuncia un attacco di precisione contro il programma di droni e missili cubano: colpita una base al porto dell'Avana. Non esclude altri raid se Cuba reagirà.",
+          "thread": {
+            "added": "2026-12-29",
+            "id": "crisi-usa-cuba"
+          },
+          "title": "Cuba, raid mirato degli Usa all'Avana. Trump minaccia l'affondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/trump-attacca-cuba-con-un-raid-mirato-ma-minaccia-laffondo_c63abc25-8b7d-4ca6-9d9a-5d092d1ec0b7.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "L'Avana accusa Washington di aver violato il diritto internazionale e interrompe i rapporti. Russia e Cina chiedono il Consiglio di sicurezza Onu d'urgenza.",
+          "thread": {
+            "added": "2026-12-29",
+            "id": "crisi-usa-cuba"
+          },
+          "title": "Cuba rompe le relazioni diplomatiche con gli Usa dopo il raid",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/lavana-lattacco-usa-ha-violato-il-diritto-internazionale_52e66bf4-2277-49f8-8eb9-55d5b1772fca.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-29T07:15:00+01:00"
+}

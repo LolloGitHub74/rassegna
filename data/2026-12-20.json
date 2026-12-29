@@ -89,6 +89,10 @@
         {
           "source": "ANSA",
           "summary": "Il presidente cubano dice di non volere uno scontro militare con gli Stati Uniti, ma avverte che un attacco avrebbe conseguenze pesanti. Resta alta la tensione con Washington.",
+          "thread": {
+            "added": "2026-12-29",
+            "id": "crisi-usa-cuba"
+          },
           "title": "Cuba, Díaz-Canel avverte gli Usa: «Sarà l'inferno se ci attaccano»",
           "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/19/presidente-cuba-avverte-gli-usa-sara-linferno-se-ci-attaccano_c5e04922-e2db-4517-aa36-d26082c64c78.html"
         }
