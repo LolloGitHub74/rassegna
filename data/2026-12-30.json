@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-30",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Il Senato approva senza modifiche il testo della Camera con 107 sì e 60 no, dopo la fiducia. Meloni: «manovra seria e responsabile». Le opposizioni: «per fortuna è l'ultima».",
+          "thread": {
+            "added": "2026-12-30",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra, ok definitivo del Senato con 107 sì: è legge",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/la-manovra-e-legge.-le-opposizioni-per-fortuna-e-lultima_418c238c-3917-4226-b0f5-fa4326e0ffeb.html"
+        },
+        {
+          "source": "Il Post",
+          "summary": "Il Cdm proroga a tutto il 2027 la possibilità di inviare aiuti militari a Kiev. Alla Lega l'impegno, non scritto, a non mandare nuove armi prima della fine della legislatura.",
+          "thread": {
+            "added": "2026-12-30",
+            "id": "negoziati-ucraina"
+          },
+          "title": "Ucraina, approvato il decreto armi con un compromesso con la Lega",
+          "update": true,
+          "url": "https://www.ilpost.it/2026/12/29/decreto-ucraina-compromesso-elezioni/"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Il ministro chiede agli Usa di fermare gli attacchi e all'Avana di liberare oltre mille prigionieri politici. Le opposizioni chiedono una condanna esplicita del raid.",
+          "thread": {
+            "added": "2026-12-30",
+            "id": "crisi-usa-cuba"
+          },
+          "title": "Cuba, Tajani al Senato: l'opzione militare non è la soluzione",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/tajani-popolo-cubano-vive-repressione-colpito-da-chi-sorvola-su-colpe-del_3a22439b-9db6-4646-bf90-ec8ceae5ea3f.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "AGI",
+          "summary": "La legge di bilancio vale circa 26 miliardi nel 2027: taglio Irpef per il ceto medio, estensione della flat tax e debutto di Quota 64 tra le misure principali.",
+          "thread": {
+            "added": "2026-12-30",
+            "id": "manovra-2027"
+          },
+          "title": "Manovra 2027, le principali misure: dall'Irpef alle pensioni",
+          "url": "https://www.agi.it/economia/news/2026-12-29/manovra-misure-40713518/"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Carlos Malatto è accusato dell'omicidio di otto persone nell'ambito del Piano Condor, durante la dittatura argentina. Il processo inizierà il 15 aprile in Corte d'Assise.",
+          "title": "Desaparecidos, ex ufficiale argentino rinviato a giudizio a Roma",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/desaparecidos-ex-ufficiale-argentino-rinviato-a-giudizio-a-roma_9ac62e85-a202-4c17-8375-f1f0b3461abc.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "La Cassazione annulla senza rinvio il sequestro dei beni disposto nell'inchiesta sull'università telematica. La decisione riguarda la legittimità del sequestro, non le accuse.",
+          "title": "Università Pegaso, la Cassazione annulla il sequestro dei beni a Iervolino",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/inchiesta-pegaso-cassazione-annulla-senza-rinvio-sequestro-beni-a-iervolino_da057b19-7dd9-4e09-b41b-ab935dc38a76.html"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Al Consiglio di sicurezza quasi tutti i Paesi condannano il raid. Per Guterres «la forza del diritto prevalga sul diritto della forza»; gli Usa difendono l'attacco.",
+          "thread": {
+            "added": "2026-12-30",
+            "id": "crisi-usa-cuba"
+          },
+          "title": "Cuba, Usa isolati all'Onu. Guterres: violato il diritto internazionale",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/gli-usa-di-trump-sotto-attacco-allonu-violato-il-diritto-internazionale_1d9313da-f69f-4ae9-b8c8-4db7a6dc476e.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "Il Sole 24 Ore",
+          "summary": "Il codice di due modelli è stato sottratto tra il 24 e il 25 dicembre da un ambiente cloud di test, sfruttando le credenziali di un dipendente. Nessun accesso ai dati utenti.",
+          "title": "Google, gli hacker rubano il codice di due versioni di Gemini",
+          "url": "https://www.ilsole24ore.com/art/gli-hacker-hanno-rubato-google-codice-due-versioni-gemini-AJs1JyzC"
+        },
+        {
+          "source": "Sky TG24",
+          "summary": "Pechino ha avviato l'esame della prima legge nazionale sull'intelligenza artificiale. Il testo non è pubblico e non è chiaro quando scatteranno i controlli.",
+          "title": "Cina, la legge sull'AI ha 81 articoli: cosa sappiamo",
+          "url": "https://tg24.sky.it/tecnologia/2026/12/29/cina-legge-ai"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-30T07:15:00+01:00"
+}

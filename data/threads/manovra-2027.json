@@ -559,6 +559,24 @@
       "summary": "Il governo pone la fiducia in Aula: il voto finale è previsto oggi, in tempo per evitare l'esercizio provvisorio. Le opposizioni attaccano: «manovra della resa», dice il Pd.",
       "title": "Manovra, fiducia al Senato: oggi il via libera definitivo",
       "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/ultima-battaglia-in-aula-sulla-manovra.-le-opposizioni-allattacco_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html"
+    },
+    {
+      "added": "2026-12-30",
+      "date": "2026-12-30",
+      "section": "Politica interna",
+      "source": "ANSA",
+      "summary": "Il Senato approva senza modifiche il testo della Camera con 107 sì e 60 no, dopo la fiducia. Meloni: «manovra seria e responsabile». Le opposizioni: «per fortuna è l'ultima».",
+      "title": "Manovra, ok definitivo del Senato con 107 sì: è legge",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/la-manovra-e-legge.-le-opposizioni-per-fortuna-e-lultima_418c238c-3917-4226-b0f5-fa4326e0ffeb.html"
+    },
+    {
+      "added": "2026-12-30",
+      "date": "2026-12-30",
+      "section": "Economia e lavoro",
+      "source": "AGI",
+      "summary": "La legge di bilancio vale circa 26 miliardi nel 2027: taglio Irpef per il ceto medio, estensione della flat tax e debutto di Quota 64 tra le misure principali.",
+      "title": "Manovra 2027, le principali misure: dall'Irpef alle pensioni",
+      "url": "https://www.agi.it/economia/news/2026-12-29/manovra-misure-40713518/"
     }
   ],
   "related": [
@@ -567,8 +585,8 @@
       "title": "Caro vita e bollette"
     }
   ],
-  "status": "aperto",
-  "summary": "La legge di bilancio per il 2027 è in Parlamento. Dopo le proteste il governo ha ritirato la misura che riduceva quasi 7mila posti nella scuola e apre a più fondi per la sanità. Alla Camera oltre 1.700 emendamenti sono stati dichiarati inammissibili; il 20 novembre la Cgil ha fatto sciopero generale. Ora la maggioranza punta a cancellare lo «spalma crediti» del Superbonus, mentre restano tensioni su pensioni e condono.",
+  "status": "chiuso",
+  "summary": "La legge di bilancio per il 2027 è in Parlamento. Dopo le proteste il governo ha ritirato la misura che riduceva quasi 7mila posti nella scuola e apre a più fondi per la sanità. Alla Camera oltre 1.700 emendamenti sono stati dichiarati inammissibili; il 20 novembre la Cgil ha fatto sciopero generale. A dicembre arrivano Quota 64 da maggio 2027, lo sconto Irpef per gli under 30, lo stop allo spalma crediti del Superbonus e il condono con silenzio-assenso. Dopo la fiducia, la Camera approva il 22 dicembre e il 29 il Senato dà il via libera definitivo: la manovra è legge.",
   "theme": "economia",
   "title": "Manovra 2027"
 }

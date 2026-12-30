@@ -38,14 +38,24 @@
   ],
   "threads": [
     {
-      "count": 62,
+      "count": 34,
       "created": "2026-11-09",
-      "first": "2026-11-03",
-      "id": "manovra-2027",
-      "last": "2026-12-29",
+      "first": "2026-11-04",
+      "id": "negoziati-ucraina",
+      "last": "2026-12-30",
       "status": "aperto",
-      "theme": "economia",
-      "title": "Manovra 2027"
+      "theme": "esteri",
+      "title": "Ucraina, i negoziati di pace"
+    },
+    {
+      "count": 9,
+      "created": "2026-12-29",
+      "first": "2026-12-14",
+      "id": "crisi-usa-cuba",
+      "last": "2026-12-30",
+      "status": "aperto",
+      "theme": "esteri",
+      "title": "Usa contro Cuba"
     },
     {
       "count": 17,
@@ -56,16 +66,6 @@
       "status": "aperto",
       "theme": "economia",
       "title": "Caro vita e bollette"
-    },
-    {
-      "count": 7,
-      "created": "2026-12-29",
-      "first": "2026-12-14",
-      "id": "crisi-usa-cuba",
-      "last": "2026-12-29",
-      "status": "aperto",
-      "theme": "esteri",
-      "title": "Usa contro Cuba"
     },
     {
       "count": 9,
@@ -98,16 +98,6 @@
       "title": "Attacchi informatici all'Italia"
     },
     {
-      "count": 33,
-      "created": "2026-11-09",
-      "first": "2026-11-04",
-      "id": "negoziati-ucraina",
-      "last": "2026-12-27",
-      "status": "aperto",
-      "theme": "esteri",
-      "title": "Ucraina, i negoziati di pace"
-    },
-    {
       "count": 15,
       "created": "2026-11-09",
       "first": "2026-11-03",
@@ -126,6 +116,16 @@
       "status": "aperto",
       "theme": "tech",
       "title": "AI e Borsa, il crollo dei titoli"
+    },
+    {
+      "count": 64,
+      "created": "2026-11-09",
+      "first": "2026-11-03",
+      "id": "manovra-2027",
+      "last": "2026-12-30",
+      "status": "chiuso",
+      "theme": "economia",
+      "title": "Manovra 2027"
     },
     {
       "count": 10,
