@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-31",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "La Corte costituzionale deciderà sul ricorso del tribunale di Torino su premio di maggioranza e firme. Dalla sentenza dipende la data delle elezioni: prende quota maggio.",
+          "thread": {
+            "added": "2026-12-31",
+            "id": "legge-elettorale"
+          },
+          "title": "Legge elettorale, sentenza della Consulta a febbraio: incognita voto anticipato",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/30/sentenza-a-febbraio-sulla-legge-elettorale-incognita-voto-anticipato_0ef9200e-9955-4fc7-9bf7-2d644f3471cf.html"
+        },
+        {
+          "source": "Il Post",
+          "summary": "Palazzo Chigi e Tajani prendono le distanze dalla scelta di Trump senza condannarla in modo esplicito, mentre le opposizioni chiedono parole più nette.",
+          "thread": {
+            "added": "2026-12-31",
+            "id": "crisi-usa-cuba"
+          },
+          "title": "Cuba, il governo italiano è stato molto cauto sull'attacco Usa",
+          "url": "https://www.ilpost.it/2026/12/30/governo-italiano-reazioni-attacco-stati-uniti-cuba"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "A dicembre l'indice cala a 89,8, sotto quota 90 per la prima volta da tre anni. Migliora invece il clima di fiducia delle imprese, da 93,9 a 95.",
+          "thread": {
+            "added": "2026-12-31",
+            "id": "caro-vita-bollette"
+          },
+          "title": "Istat, la fiducia dei consumatori scende ai minimi dal 2022",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/listat-per-i-consumatori-fiducia-ai-minimi-dal-2022_f8c10188-667a-47e7-8866-b3e088d81306.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Dal primo gennaio scatta il divieto di importare gas liquefatto russo nell'Unione. Le riserve europee sono al 54,6%, quelle italiane al 69%.",
+          "thread": {
+            "added": "2026-12-31",
+            "id": "caro-vita-bollette"
+          },
+          "title": "Gas, stoccaggi Ue al 55% alla vigilia dello stop al Gnl russo",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/stoccaggi-di-gas-ue-al-55-alla-vigilia-dello-stop-al-gnl-russo_fe5c3ac3-c155-469b-ba43-82ed4ab05512.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "La capitalizzazione della Borsa di Milano cresce ancora e arriva al 51,7% del Pil, mentre l'indice Ftse Mib chiude l'anno in rialzo del 14,8%.",
+          "title": "Borsa, nel 2026 Piazza Affari vale 1.181 miliardi",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/nel-2026-la-capitalizzazione-di-piazza-affari-cresce-ancora-a-1.181-miliardi_018b3d66-5df2-4a61-a232-5185b8ac66b8.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "La Procura di Cassino apre un nuovo fascicolo sulla morte del carabiniere Santino Tuzi, legata al delitto di Serena Mollicone, mettendo in discussione la tesi del suicidio.",
+          "title": "Caso Mollicone, sulla morte del brigadiere Tuzi si indaga per omicidio",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/serena-mollicone-procura-apre-uninchiesta-per-lomicidio-del-brigadiere-tuzi_e98a89ee-1e95-490f-aed2-272e57e843e6.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "L'ex imam rapito a Milano nel 2003 è stato fermato in Egitto, ma sarà rilasciato: i pm di Milano hanno annullato il mandato d'arresto perché la pena è estinta.",
+          "title": "Abu Omar, arresto lampo in Egitto ma la pena è prescritta",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/abu-omar-arresto-lampo-in-egitto-ma-la-pena-e-prescritta_780bee56-6768-4009-860c-d77a7000d6f4.html"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Secondo Mosca i due presidenti hanno concordato un nuovo round di colloqui tra Russia e Ucraina negli Emirati Arabi Uniti a gennaio.",
+          "thread": {
+            "added": "2026-12-31",
+            "id": "negoziati-ucraina"
+          },
+          "title": "Ucraina, il Cremlino: Putin e Trump d'accordo su nuovi negoziati a gennaio",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/cremlino-putin-e-trump-hanno-concordato-nuovi-negoziati-negli-emirati-in-gennaio_7f53ef1e-10d6-4ad3-9788-656e35a7de3d.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Il presidente Usa dice che le discussioni con L'Avana vanno bene ma non esclude un altro attacco. Cuba nega contatti, la Cina parla di un «vaso di Pandora».",
+          "thread": {
+            "added": "2026-12-31",
+            "id": "crisi-usa-cuba"
+          },
+          "title": "Cuba, Trump non molla: pronto a nuovi raid se servirà",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/trump-non-molla-su-cuba-pronto-a-nuovi-raid-se-servira_eda35ac6-2463-4754-b6a3-34d5d3a9cf49.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Secondo Haaretz Israele propone un piano pilota: se Hamas non si disarma a Rafah entro tre mesi riprenderanno le operazioni di terra. Attesi i primi soldati marocchini.",
+          "title": "Gaza, piano Israele-Usa: disarmo di Hamas a Rafah entro tre mesi",
+          "url": "https://www.ansa.it/ansamed/it/notizie/rubriche/politica/2026/12/30/piano-pilota-israele-usa-su-gaza-disarno-hamas-in-3-mesi-o-ripresa-guerra_76174f59-3ee7-41d2-872d-7c9997658164.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Diventa effettiva la sanzione del Garante per i dati raccolti su Facebook e Instagram con le informazioni elettorali diffuse prima del voto del 2022.",
+          "title": "Privacy, Meta rinuncia alla causa: scatta la multa da 25 milioni",
+          "url": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/30/a-meta-una-sanzione-di-25-milioni-di-euro-gruppo-rinuncia-a-causa-con-garante_ddf5aad3-bbf4-445f-a02b-643fae8a2084.html"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Quasi uno al giorno, per il quinto anno sopra quota 300: in testa Toscana, Lazio e Lombardia. A Roma gli eventi estremi passano da 4 a 11 in un anno.",
+          "title": "Clima, Legambiente: 350 eventi meteo estremi in Italia nel 2026",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/legambiente-350-eventi-meteo-estremi-in-italia-nel-2026.-roma-e-firenze_3c6a0a4a-df8d-4057-a1a8-32416d4b6487.html"
+        }
+      ],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2026-12-31T07:15:00+01:00"
+}
