@@ -38,24 +38,34 @@
   ],
   "threads": [
     {
-      "count": 35,
+      "count": 36,
       "created": "2026-11-09",
       "first": "2026-11-04",
       "id": "negoziati-ucraina",
-      "last": "2026-12-31",
+      "last": "2027-01-01",
       "status": "aperto",
       "theme": "esteri",
       "title": "Ucraina, i negoziati di pace"
     },
     {
-      "count": 19,
+      "count": 20,
       "created": "2026-11-09",
       "first": "2026-11-03",
       "id": "caro-vita-bollette",
-      "last": "2026-12-31",
+      "last": "2027-01-01",
       "status": "aperto",
       "theme": "economia",
       "title": "Caro vita e bollette"
+    },
+    {
+      "count": 12,
+      "created": "2026-12-29",
+      "first": "2026-12-14",
+      "id": "crisi-usa-cuba",
+      "last": "2027-01-01",
+      "status": "aperto",
+      "theme": "esteri",
+      "title": "Usa contro Cuba"
     },
     {
       "count": 3,
@@ -66,16 +76,6 @@
       "status": "aperto",
       "theme": "politica",
       "title": "La nuova legge elettorale"
-    },
-    {
-      "count": 11,
-      "created": "2026-12-29",
-      "first": "2026-12-14",
-      "id": "crisi-usa-cuba",
-      "last": "2026-12-31",
-      "status": "aperto",
-      "theme": "esteri",
-      "title": "Usa contro Cuba"
     },
     {
       "count": 9,

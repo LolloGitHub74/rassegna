@@ -1,0 +1,94 @@
+{
+  "date": "2027-01-01",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Nel discorso di fine anno il presidente avverte che l'ordine internazionale è a rischio, dice che la pace non è vassallaggio e ai giovani: «Abbiamo bisogno di voi».",
+          "title": "Mattarella: «Mondo in frantumi e tornano le cannoniere»",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-non-dimentichiamo-chi-soffre-chi-e-solo-chi-non-puo_d851b6a1-4175-44dd-b6d4-e6a8e8ccd298.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "Il Post",
+          "summary": "L'aumento è in linea con l'inflazione programmata, ma su alcune tratte è molto più alto: +12,96% sulla Tangenziale esterna di Milano. Nessun rincaro su altre concessioni.",
+          "title": "Autostrade, da oggi i pedaggi aumentano in media del 2,1%",
+          "url": "https://www.ilpost.it/2026/12/31/aumento-pedaggio-autostrada/"
+        },
+        {
+          "source": "Sky TG24",
+          "summary": "Secondo le stime la spesa annua di una famiglia può arrivare fino a 3mila euro. Da gennaio scatta però il tetto al prezzo del gas usato per produrre elettricità.",
+          "thread": {
+            "added": "2027-01-01",
+            "id": "caro-vita-bollette"
+          },
+          "title": "Bollette, nel 2027 prezzi di luce e gas in aumento: le stime",
+          "url": "https://tg24.sky.it/economia/2026/12/30/bollette-luce-gas-aumento-prezzi-2027"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Dopo gli ultimi raid su otto regioni ucraine scatta la pausa di 48 ore. La Russia parla di centinaia di violazioni, ma anche di scontri meno intensi.",
+          "thread": {
+            "added": "2027-01-01",
+            "id": "negoziati-ucraina"
+          },
+          "title": "Ucraina, in vigore la tregua di Capodanno: Mosca denuncia violazioni",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/mosca-denuncia-sporadiche-violazioni-ucraine-del-cessate-il-fuoco_4f7aff4a-8e82-4ec0-a8ca-fdc1c1485834.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Trump parla di «ottime conversazioni», ma per il viceministro degli Esteri cubano non c'è alcun negoziato. Il Papa chiede un dialogo per evitare l'escalation.",
+          "thread": {
+            "added": "2027-01-01",
+            "id": "crisi-usa-cuba"
+          },
+          "title": "Cuba smentisce Trump: nessun negoziato né dialogo con gli Usa",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/cuba-al-momento-nessun-negoziato-ne-dialogo-con-gli-usa_1846689f-4ff6-4796-8c5f-03fd625bd38d.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [
+        {
+          "source": "Il Post",
+          "summary": "A un anno dal rogo nel bar svizzero, con 41 morti tra cui sei giovani italiani, non ci sono ancora accordi sui risarcimenti e non si sa quando inizierà il processo.",
+          "title": "Crans-Montana, un anno dopo l'incendio di Capodanno",
+          "url": "https://www.ilpost.it/2026/12/31/incendio-crans-montana-anniversario-strage"
+        }
+      ],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2027-01-01T07:15:00+01:00"
+}
