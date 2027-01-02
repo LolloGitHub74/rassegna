@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-02",
+  "sections": [
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Sgombero con idranti e lacrimogeni all'ex caserma Stamoto, con agenti feriti. Il sindaco accusa il ministero di non aver previsto l'arrivo di migliaia di persone.",
+          "title": "Bologna, scontri al rave di Capodanno: Lepore attacca il Viminale",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/rave-con-scontri-e-polemiche-lepore-attacca-il-viminale_7c5964aa-f2d9-406f-9ed6-7a04db3afcc4.html"
+        }
+      ],
+      "key": "politica",
+      "title": "Politica interna"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Con la manovra la componente fissa dell'accisa sale da oggi da 32 a 35,50 euro ogni mille sigarette e poi a 38,50 da luglio. Rincari anche per tabacco riscaldato ed e-cig.",
+          "title": "Sigarette, nel 2027 doppio rialzo delle accise",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/rincari-in-vista-per-le-sigarette-nel-2027-doppio-rialzo-delle-accise_8ada993e-378d-4b63-9b2c-45e7f12759da.html"
+        }
+      ],
+      "key": "economia",
+      "title": "Economia e lavoro"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Un 28enne è morto a Pompei per un petardo esploso tra le mani. I feriti sono 294, più dello scorso anno, 57 i minori; sequestrate 450 armi da sparo.",
+          "title": "Capodanno, un morto e circa 300 feriti per i botti",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/trecento-i-feriti-nella-notte-di-capodanno.-boom-di-armi-da-sparo-sequestrate_04db9ebf-42a9-42cb-9514-2fbe500033f4.html"
+        }
+      ],
+      "key": "sicurezza",
+      "title": "Sicurezza e giustizia"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Trump annuncia l'attacco: colpiti centinaia di obiettivi, esplosioni a Teheran e Mashhad. Non è confermata la sorte della Guida suprema. L'Iran lancia missili su Israele.",
+          "thread": {
+            "added": "2027-01-02",
+            "id": "crisi-iran-usa"
+          },
+          "title": "Iran, Usa e Israele riprendono i bombardamenti: nel mirino Khamenei",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/trump-abbiamo-attaccato-liran.-nel-mirino-la-guida-suprema-mojtaba-khamenei._2b47a11f-84c8-426a-a446-0a3c81645f10.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Finita la tregua di Capodanno con accuse reciproche: per Kiev i raid russi hanno ucciso sei civili. Intanto Russia e Ucraina si scambiano 350 prigionieri ciascuna.",
+          "thread": {
+            "added": "2027-01-02",
+            "id": "negoziati-ucraina"
+          },
+          "title": "Ucraina, Kiev: sei morti nelle violazioni russe della tregua",
+          "update": true,
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/kiev-sei-morti-e-15-feriti-in-violazioni-della-tregua-da-parte-dei-russi_d4e0aba8-b397-4c3b-8458-adf5208d585a.html"
+        },
+        {
+          "source": "ANSA",
+          "summary": "Nel primo giorno dell'anno almeno 18 persone sono morte nei raid aerei israeliani sulla Striscia, nonostante il cessate il fuoco in vigore da ottobre 2025.",
+          "title": "Gaza, Capodanno di sangue: 18 uccisi dai raid israeliani",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/media-salgono-a-17-i-morti-nei-raid-israeliani-a-gaza_425b4970-450d-4d8d-9a56-2fc716c52ed6.html"
+        }
+      ],
+      "key": "esteri",
+      "title": "Politica estera"
+    },
+    {
+      "items": [
+        {
+          "source": "ANSA",
+          "summary": "Diverse banche sospendono in via precauzionale l'home banking durante le feste di fine anno per proteggersi da possibili attacchi informatici.",
+          "thread": {
+            "added": "2027-01-02",
+            "id": "attacchi-informatici-italia"
+          },
+          "title": "Banche, stop all'home banking fino al 4 gennaio contro gli hacker",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/stop-allhome-banking-su-diverse-banche-fino-al-4-gennaio-contro-gli-attacchi_c0945425-5a6c-48df-8b08-913aa70cf359.html"
+        }
+      ],
+      "key": "tech",
+      "title": "Tecnologia e AI"
+    },
+    {
+      "items": [],
+      "key": "ambiente",
+      "title": "Ambiente e clima"
+    },
+    {
+      "items": [],
+      "key": "societa",
+      "title": "Società"
+    }
+  ],
+  "updatedAt": "2027-01-02T07:15:00+01:00"
+}
